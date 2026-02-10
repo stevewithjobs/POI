@@ -1,0 +1,988 @@
+user_id,trajectory_length,current_poi,target_poi,shortest_path_hops,poi_from,poi_to,edge_exists,edge_weight,global_rank,global_percentile,source_out_degree,source_rank,source_percentile,target_in_degree,target_out_degree,current_poi_category,target_poi_category
+0,29,4,29,3.0,4,29,False,0,,,0,,,17,17,Subway,Beach
+1,29,1175,2398,3.0,1175,2398,False,0,,,0,,,14,15,Airport,Bar
+2,29,70,70,0.0,70,70,False,0,,,0,,,13,12,Church,Church
+3,29,94,97,1.0,94,97,True,1,1316.0,2.3429710867397806,42,7.0,16.666666666666664,4,4,Mall,Food & Drink Shop
+4,28,1831,106,3.0,1831,106,False,0,,,0,,,14,11,Subway,Deli / Bodega
+5,29,151,147,1.0,151,147,True,1,1316.0,2.3429710867397806,8,4.0,50.0,13,12,Coffee Shop,School
+7,29,1763,2560,3.0,1763,2560,False,0,,,0,,,15,14,Office,Asian Restaurant
+8,29,235,241,3.0,235,241,False,0,,,0,,,9,11,Gym / Fitness Center,Hotel
+9,29,264,261,1.0,264,261,True,1,1316.0,2.3429710867397806,4,3.0,75.0,11,6,Food & Drink Shop,Food & Drink Shop
+10,29,290,287,1.0,290,287,True,1,1316.0,2.3429710867397806,3,2.0,66.66666666666666,4,6,College Academic Building,College Academic Building
+11,29,306,297,2.0,306,297,False,0,,,0,,,126,124,French Restaurant,Park
+12,29,319,321,1.0,319,321,True,1,1316.0,2.3429710867397806,6,6.0,100.0,8,8,Building,Burger Joint
+13,29,350,406,3.0,350,406,False,0,,,0,,,13,15,Coffee Shop,Movie Theater
+14,29,371,372,1.0,371,372,True,1,1316.0,2.3429710867397806,4,3.0,75.0,4,3,Office,Donut Shop
+15,28,95,4317,3.0,95,4317,False,0,,,0,,,15,15,Department Store,City
+16,29,1426,417,3.0,1426,417,False,0,,,0,,,8,9,Hobby Shop,Bar
+17,29,438,438,0.0,438,438,False,0,,,0,,,10,10,Gym / Fitness Center,Gym / Fitness Center
+18,24,458,45,1.0,458,45,True,4,64.0,0.11394388263780088,8,1.0,12.5,237,249,Bus Station,Airport
+19,29,472,470,1.0,472,470,True,1,1316.0,2.3429710867397806,3,2.0,66.66666666666666,17,16,Gym / Fitness Center,Park
+20,29,493,214,1.0,493,214,True,1,1316.0,2.3429710867397806,8,3.0,37.5,89,94,Park,Park
+21,29,518,3914,4.0,518,3914,False,0,,,0,,,11,11,Bar,Food & Drink Shop
+22,29,527,529,1.0,527,529,True,1,1316.0,2.3429710867397806,7,3.0,42.857142857142854,11,11,Bar,Home (private)
+23,29,366,1114,3.0,366,1114,False,0,,,0,,,28,29,College Academic Building,Hotel
+24,29,581,690,3.0,581,690,False,0,,,0,,,15,15,Food & Drink Shop,Bar
+25,29,583,585,2.0,583,585,False,0,,,0,,,6,9,Bank,Coffee Shop
+26,29,591,591,0.0,591,591,False,0,,,0,,,18,18,Home (private),Home (private)
+27,28,633,606,2.0,633,606,False,0,,,0,,,12,9,Coffee Shop,Government Building
+28,29,635,636,1.0,635,636,True,1,1316.0,2.3429710867397806,2,1.0,50.0,2,11,Home (private),Home (private)
+29,28,831,4007,3.0,831,4007,False,0,,,0,,,6,6,Bar,Snack Place
+30,29,672,675,1.0,672,675,True,1,1316.0,2.3429710867397806,12,4.0,33.33333333333333,10,8,Plaza,Sandwich Place
+31,29,55,692,2.0,55,692,False,0,,,0,,,12,13,Art Museum,Office
+32,29,710,773,4.0,710,773,False,0,,,0,,,6,7,College Academic Building,Ramen /  Noodle House
+33,29,734,734,0.0,734,734,False,0,,,0,,,1,0,Home (private),Home (private)
+34,29,1206,1578,3.0,1206,1578,False,0,,,0,,,11,11,Airport,Camera Store
+35,29,10,298,3.0,10,298,False,0,,,0,,,36,37,Coffee Shop,Medical Center
+36,29,765,767,1.0,765,767,True,1,1316.0,2.3429710867397806,6,4.0,66.66666666666666,4,5,Food & Drink Shop,Drugstore / Pharmacy
+37,29,777,777,0.0,777,777,False,0,,,0,,,7,5,Gym / Fitness Center,Gym / Fitness Center
+38,29,2278,780,3.0,2278,780,False,0,,,0,,,12,10,Café,Bar
+39,29,796,797,1.0,796,797,True,1,1316.0,2.3429710867397806,9,2.0,22.22222222222222,5,9,General Travel,Office
+40,29,626,2462,4.0,626,2462,False,0,,,0,,,12,12,Diner,American Restaurant
+41,29,278,249,2.0,278,249,False,0,,,0,,,98,103,Movie Theater,Movie Theater
+42,29,1679,4038,3.0,1679,4038,False,0,,,0,,,7,7,College Academic Building,Donut Shop
+43,29,877,877,0.0,877,877,False,0,,,0,,,3,3,Home (private),Home (private)
+44,29,1763,244,2.0,1763,244,False,0,,,0,,,230,242,Office,Airport
+45,29,2413,435,3.0,2413,435,False,0,,,0,,,25,34,Burger Joint,Electronics Store
+46,29,925,517,2.0,925,517,False,0,,,0,,,48,44,Gym / Fitness Center,Train Station
+47,29,244,2396,1.0,244,2396,True,2,277.0,0.4931633670417319,242,12.0,4.958677685950414,12,12,Airport,Airport
+48,29,947,948,1.0,947,948,True,1,1316.0,2.3429710867397806,6,1.0,16.666666666666664,6,7,Hardware Store,Building
+49,29,2479,952,3.0,2479,952,False,0,,,0,,,3,3,Food & Drink Shop,Home (private)
+50,29,2806,3866,3.0,2806,3866,False,0,,,0,,,9,9,Food & Drink Shop,Gym / Fitness Center
+51,29,910,1111,3.0,910,1111,False,0,,,0,,,19,20,American Restaurant,Church
+52,29,983,983,0.0,983,983,False,0,,,0,,,25,26,Home (private),Home (private)
+53,29,1018,2940,4.0,1018,2940,False,0,,,0,,,11,18,Coffee Shop,Smoke Shop
+54,29,1027,757,1.0,1027,757,True,1,1316.0,2.3429710867397806,7,1.0,14.285714285714285,14,11,Bakery,Medical Center
+55,29,3,3111,4.0,3,3111,False,0,,,0,,,18,18,Plaza,Gym / Fitness Center
+56,29,1058,1052,1.0,1058,1052,True,1,1316.0,2.3429710867397806,7,2.0,28.57142857142857,6,8,Bus Station,Bus Station
+57,29,1090,1095,1.0,1090,1095,True,1,1316.0,2.3429710867397806,17,9.0,52.94117647058824,2,2,Train Station,Bus Station
+58,29,2129,137,2.0,2129,137,False,0,,,0,,,423,412,Bar,Train Station
+59,29,1113,1113,0.0,1113,1113,False,0,,,0,,,8,8,Gym / Fitness Center,Gym / Fitness Center
+60,29,1118,1119,1.0,1118,1119,True,1,1316.0,2.3429710867397806,15,1.0,6.666666666666667,4,10,Residential Building (Apartment / Condo),School
+61,28,989,1138,1.0,989,1138,True,1,1316.0,2.3429710867397806,8,6.0,75.0,7,7,University,College Academic Building
+62,29,1145,1131,1.0,1145,1131,True,1,1316.0,2.3429710867397806,4,1.0,25.0,5,5,Park,Office
+63,29,1148,1151,1.0,1148,1151,True,1,1316.0,2.3429710867397806,5,2.0,40.0,8,8,Thai Restaurant,Subway
+64,29,1156,1157,1.0,1156,1157,True,1,1316.0,2.3429710867397806,9,2.0,22.22222222222222,3,3,Gym / Fitness Center,Home (private)
+65,29,1166,1170,3.0,1166,1170,False,0,,,0,,,8,8,Historic Site,Bar
+66,29,1891,1176,3.0,1891,1176,False,0,,,0,,,11,9,Mexican Restaurant,Sandwich Place
+67,29,1190,2403,3.0,1190,2403,False,0,,,0,,,20,20,Subway,Food Truck
+68,29,1215,1215,0.0,1215,1215,False,0,,,0,,,11,11,Home (private),Home (private)
+69,29,1224,1224,0.0,1224,1224,False,0,,,0,,,8,8,Office,Office
+70,29,1296,1284,1.0,1296,1284,True,1,1316.0,2.3429710867397806,2,2.0,100.0,7,7,College Academic Building,Residential Building (Apartment / Condo)
+71,29,577,2978,3.0,577,2978,False,0,,,0,,,6,6,Performing Arts Venue,Falafel Restaurant
+72,29,45,1312,2.0,45,1312,False,0,,,0,,,4,4,Airport,Home (private)
+73,29,249,1149,1.0,249,1149,True,1,1316.0,2.3429710867397806,103,102.0,99.02912621359224,19,19,Movie Theater,Beer Garden
+74,29,477,1329,3.0,477,1329,False,0,,,0,,,9,10,Bar,Professional & Other Places
+75,29,1207,1348,3.0,1207,1348,False,0,,,0,,,21,15,Coffee Shop,Deli / Bodega
+76,28,1355,453,1.0,1355,453,True,1,1316.0,2.3429710867397806,19,8.0,42.10526315789473,7,7,Office,Salon / Barbershop
+77,29,1396,1397,1.0,1396,1397,True,1,1316.0,2.3429710867397806,20,1.0,5.0,10,11,Neighborhood,Medical Center
+78,29,176,248,2.0,176,248,False,0,,,0,,,122,120,Burger Joint,Park
+79,29,1440,1433,1.0,1440,1433,True,1,1316.0,2.3429710867397806,3,1.0,33.33333333333333,13,14,Medical Center,Office
+80,29,1444,1444,0.0,1444,1444,False,0,,,0,,,6,5,Spiritual Center,Spiritual Center
+81,29,806,1452,1.0,806,1452,True,1,1316.0,2.3429710867397806,57,19.0,33.33333333333333,23,24,Subway,Home (private)
+82,29,239,2125,3.0,239,2125,False,0,,,0,,,6,7,Stadium,Bar
+83,29,366,5072,4.0,366,5072,False,0,,,0,,,5,6,College Academic Building,Office
+84,29,1497,1507,2.0,1497,1507,False,0,,,0,,,6,5,Other Great Outdoors,American Restaurant
+85,29,1517,788,4.0,1517,788,False,0,,,0,,,16,13,Other Great Outdoors,Music Venue
+86,29,1540,689,3.0,1540,689,False,0,,,0,,,42,43,Office,Stadium
+87,29,4305,592,5.0,4305,592,False,0,,,0,,,3,3,General Entertainment,Event Space
+88,29,1025,1557,4.0,1025,1557,False,0,,,0,,,3,2,Electronics Store,Office
+89,29,1564,1564,0.0,1564,1564,False,0,,,0,,,9,10,Home (private),Home (private)
+90,29,187,187,0.0,187,187,False,0,,,0,,,34,37,Airport,Airport
+91,29,2196,1606,2.0,2196,1606,False,0,,,0,,,31,31,Gym / Fitness Center,Bar
+92,29,3135,924,3.0,3135,924,False,0,,,0,,,12,12,Bar,Music Venue
+93,29,1623,1623,0.0,1623,1623,False,0,,,0,,,8,9,Coffee Shop,Coffee Shop
+94,29,514,47,3.0,514,47,False,0,,,0,,,111,115,Bar,Airport
+95,28,1650,1658,1.0,1650,1658,True,1,1316.0,2.3429710867397806,12,8.0,66.66666666666666,8,7,Bar,Diner
+96,29,3011,3199,4.0,3011,3199,False,0,,,0,,,5,6,Coffee Shop,College Academic Building
+97,29,2910,638,3.0,2910,638,False,0,,,0,,,51,52,Bar,Food & Drink Shop
+98,29,1701,1544,4.0,1701,1544,False,0,,,0,,,3,3,Beer Garden,Bar
+99,29,1704,1708,1.0,1704,1708,True,1,1316.0,2.3429710867397806,9,4.0,44.44444444444444,11,12,Office,Mexican Restaurant
+100,29,1713,3171,5.0,1713,3171,False,0,,,0,,,7,7,Gym / Fitness Center,American Restaurant
+101,29,244,544,2.0,244,544,False,0,,,0,,,18,17,Airport,Coffee Shop
+102,26,1762,2263,2.0,1762,2263,False,0,,,0,,,3,4,Subway,Subway
+103,29,1758,1765,2.0,1758,1765,False,0,,,0,,,4,4,Home (private),Other Great Outdoors
+104,29,185,1774,2.0,185,1774,False,0,,,0,,,9,9,Gym / Fitness Center,Coffee Shop
+105,29,1785,1781,1.0,1785,1781,True,1,1316.0,2.3429710867397806,10,2.0,20.0,6,7,Athletic & Sport,Hotel
+106,29,394,1786,1.0,394,1786,True,1,1316.0,2.3429710867397806,44,9.0,20.454545454545457,11,17,Building,Office
+107,29,1763,2727,3.0,1763,2727,False,0,,,0,,,10,11,Office,Food & Drink Shop
+108,29,316,724,3.0,316,724,False,0,,,0,,,36,37,Hotel,Bar
+109,29,1045,1812,1.0,1045,1812,True,1,1316.0,2.3429710867397806,18,2.0,11.11111111111111,7,7,Coffee Shop,Office
+110,29,47,244,1.0,47,244,True,4,64.0,0.11394388263780088,115,3.0,2.608695652173913,230,242,Airport,Airport
+111,29,485,1422,2.0,485,1422,False,0,,,0,,,12,11,Plaza,Sculpture Garden
+112,28,711,4305,3.0,711,4305,False,0,,,0,,,1,1,Fast Food Restaurant,General Entertainment
+113,29,928,928,0.0,928,928,False,0,,,0,,,23,23,Office,Office
+114,29,2417,205,3.0,2417,205,False,0,,,0,,,9,9,Bar,Pizza Place
+115,29,137,3308,2.0,137,3308,False,0,,,0,,,9,9,Train Station,Gym / Fitness Center
+116,29,1696,733,1.0,1696,733,True,1,1316.0,2.3429710867397806,11,3.0,27.27272727272727,16,17,Theater,Coffee Shop
+117,29,1887,1883,1.0,1887,1883,True,1,1316.0,2.3429710867397806,34,4.0,11.76470588235294,15,16,Neighborhood,Subway
+118,29,1416,56,2.0,1416,56,False,0,,,0,,,82,87,Clothing Store,Electronics Store
+119,29,2237,2110,4.0,2237,2110,False,0,,,0,,,9,9,Park,Bar
+120,29,1910,1909,2.0,1910,1909,False,0,,,0,,,7,6,Bar,American Restaurant
+121,29,611,611,0.0,611,611,False,0,,,0,,,25,15,University,University
+122,29,1921,1271,1.0,1921,1271,True,1,1316.0,2.3429710867397806,7,2.0,28.57142857142857,29,33,Home (private),Subway
+123,29,1984,4305,4.0,1984,4305,False,0,,,0,,,1,1,Theater,General Entertainment
+124,29,1949,1948,1.0,1949,1948,True,1,1316.0,2.3429710867397806,5,2.0,40.0,10,8,Coffee Shop,Bus Station
+125,29,1952,1952,0.0,1952,1952,False,0,,,0,,,9,8,Library,Library
+126,29,225,1717,3.0,225,1717,False,0,,,0,,,9,10,Park,Mexican Restaurant
+127,29,1968,1968,0.0,1968,1968,False,0,,,0,,,5,6,Gym / Fitness Center,Gym / Fitness Center
+128,29,449,1304,2.0,449,1304,False,0,,,0,,,8,8,Movie Theater,Library
+129,29,856,856,0.0,856,856,False,0,,,0,,,27,29,Coffee Shop,Coffee Shop
+130,29,2978,1431,2.0,2978,1431,False,0,,,0,,,11,11,Falafel Restaurant,Bar
+131,29,5051,94,4.0,5051,94,False,0,,,0,,,47,42,Café,Mall
+132,29,2024,2024,0.0,2024,2024,False,0,,,0,,,20,19,Home (private),Home (private)
+133,29,436,2037,3.0,436,2037,False,0,,,0,,,12,12,Coffee Shop,Food & Drink Shop
+134,29,2043,2043,0.0,2043,2043,False,0,,,0,,,2,2,Gym / Fitness Center,Gym / Fitness Center
+135,29,46,45,1.0,46,45,True,4,64.0,0.11394388263780088,19,1.0,5.263157894736842,237,249,Airport,Airport
+136,29,223,301,2.0,223,301,False,0,,,0,,,47,49,Market,Food & Drink Shop
+137,28,2059,2059,0.0,2059,2059,False,0,,,0,,,16,16,Office,Office
+138,29,1421,601,2.0,1421,601,False,0,,,0,,,8,8,Science Museum,Beer Garden
+139,29,358,2073,2.0,358,2073,False,0,,,0,,,12,12,Bridge,Office
+140,29,176,2081,3.0,176,2081,False,0,,,0,,,5,6,Burger Joint,Asian Restaurant
+141,29,1937,689,3.0,1937,689,False,0,,,0,,,42,43,Bar,Stadium
+142,29,2115,2116,1.0,2115,2116,True,1,1316.0,2.3429710867397806,8,1.0,12.5,13,10,Coffee Shop,Gym / Fitness Center
+143,29,2128,2128,0.0,2128,2128,False,0,,,0,,,1,1,Gym / Fitness Center,Gym / Fitness Center
+144,29,137,2131,2.0,137,2131,False,0,,,0,,,12,12,Train Station,Office
+145,29,2148,2148,0.0,2148,2148,False,0,,,0,,,1,1,Home (private),Home (private)
+146,29,1228,3595,3.0,1228,3595,False,0,,,0,,,13,11,Stadium,Gym / Fitness Center
+147,29,2162,2165,3.0,2162,2165,False,0,,,0,,,13,14,Office,Gym / Fitness Center
+148,29,3018,2167,4.0,3018,2167,False,0,,,0,,,26,28,Tea Room,Recycling Facility
+149,29,2178,656,4.0,2178,656,False,0,,,0,,,9,9,Bank,Coffee Shop
+150,29,2184,2188,1.0,2184,2188,True,1,1316.0,2.3429710867397806,8,4.0,50.0,11,13,Home (private),High School
+151,29,2192,2195,1.0,2192,2195,True,1,1316.0,2.3429710867397806,3,2.0,66.66666666666666,2,2,Bagel Shop,Student Center
+152,29,2196,45,2.0,2196,45,False,0,,,0,,,237,249,Gym / Fitness Center,Airport
+153,29,1206,244,1.0,1206,244,True,4,64.0,0.11394388263780088,30,1.0,3.3333333333333335,230,242,Airport,Airport
+154,28,1692,849,3.0,1692,849,False,0,,,0,,,22,20,Music Venue,Music Venue
+155,25,4709,2225,5.0,4709,2225,False,0,,,0,,,2,7,Coffee Shop,Food Truck
+156,29,2239,2240,1.0,2239,2240,True,1,1316.0,2.3429710867397806,9,1.0,11.11111111111111,9,8,Church,Home (private)
+157,29,398,2254,,398,2254,False,0,,,0,,,0,0,City,unknown
+158,29,2269,1462,1.0,2269,1462,True,1,1316.0,2.3429710867397806,5,5.0,100.0,27,28,Subway,Subway
+159,29,2276,2286,1.0,2276,2286,True,1,1316.0,2.3429710867397806,19,16.0,84.21052631578947,3,4,General Entertainment,Music Venue
+160,29,2290,2023,1.0,2290,2023,True,1,1316.0,2.3429710867397806,9,5.0,55.55555555555556,4,4,Clothing Store,Sandwich Place
+161,29,2295,1082,1.0,2295,1082,True,1,1316.0,2.3429710867397806,8,8.0,100.0,15,14,Home (private),Subway
+162,29,2317,2318,1.0,2317,2318,True,1,1316.0,2.3429710867397806,18,5.0,27.77777777777778,17,16,Bank,Post Office
+163,29,2352,2352,0.0,2352,2352,False,0,,,0,,,5,10,Medical Center,Medical Center
+164,28,2357,522,2.0,2357,522,False,0,,,0,,,16,21,Road,Bridge
+165,29,100,1038,2.0,100,1038,False,0,,,0,,,23,19,Subway,Light Rail
+166,29,1954,2343,2.0,1954,2343,False,0,,,0,,,4,4,Food & Drink Shop,Clothing Store
+167,29,1784,2388,3.0,1784,2388,False,0,,,0,,,5,7,Neighborhood,Office
+168,29,2394,2394,0.0,2394,2394,False,0,,,0,,,5,4,Caribbean Restaurant,Caribbean Restaurant
+169,29,1910,1711,3.0,1910,1711,False,0,,,0,,,9,9,Bar,Middle Eastern Restaurant
+170,29,2406,412,1.0,2406,412,True,1,1316.0,2.3429710867397806,7,1.0,14.285714285714285,18,17,Deli / Bodega,American Restaurant
+171,29,2126,908,4.0,2126,908,False,0,,,0,,,22,17,Seafood Restaurant,Bar
+172,29,45,244,1.0,45,244,True,11,6.0,0.010682238997293833,249,1.0,0.4016064257028112,230,242,Airport,Airport
+173,28,2427,553,3.0,2427,553,False,0,,,0,,,23,23,Art Gallery,Bowling Alley
+174,29,2927,1998,4.0,2927,1998,False,0,,,0,,,9,8,Tapas Restaurant,Coffee Shop
+175,29,2435,2435,0.0,2435,2435,False,0,,,0,,,9,5,Other Great Outdoors,Other Great Outdoors
+176,29,1198,2441,3.0,1198,2441,False,0,,,0,,,4,4,Food & Drink Shop,Home (private)
+177,29,253,17,3.0,253,17,False,0,,,0,,,92,99,Other Great Outdoors,Department Store
+178,29,2453,1389,1.0,2453,1389,True,1,1316.0,2.3429710867397806,14,2.0,14.285714285714285,14,15,Coffee Shop,Coffee Shop
+179,29,2460,2459,1.0,2460,2459,True,1,1316.0,2.3429710867397806,17,2.0,11.76470588235294,17,17,Food & Drink Shop,Gym / Fitness Center
+180,29,10,2469,3.0,10,2469,False,0,,,0,,,10,15,Coffee Shop,Food & Drink Shop
+181,29,2474,2473,1.0,2474,2473,True,1,1316.0,2.3429710867397806,8,1.0,12.5,5,4,Residential Building (Apartment / Condo),Office
+182,29,1365,2480,2.0,1365,2480,False,0,,,0,,,18,21,Coffee Shop,Office
+183,29,2487,2493,1.0,2487,2493,True,1,1316.0,2.3429710867397806,5,5.0,100.0,2,2,School,School
+184,29,2502,864,3.0,2502,864,False,0,,,0,,,12,14,Coffee Shop,Ramen /  Noodle House
+185,29,2510,2511,1.0,2510,2511,True,1,1316.0,2.3429710867397806,4,1.0,25.0,4,4,Home (private),Other Great Outdoors
+186,29,239,2658,3.0,239,2658,False,0,,,0,,,5,4,Stadium,Coffee Shop
+187,29,503,1775,3.0,503,1775,False,0,,,0,,,53,48,Other Great Outdoors,Airport
+188,29,47,187,1.0,47,187,True,7,21.0,0.03738783649052842,115,1.0,0.8695652173913043,34,37,Airport,Airport
+189,29,2530,2530,0.0,2530,2530,False,0,,,0,,,10,9,Office,Office
+190,29,3036,45,2.0,3036,45,False,0,,,0,,,237,249,Bar,Airport
+191,29,180,489,3.0,180,489,False,0,,,0,,,16,18,Airport,Coffee Shop
+192,29,2548,2548,0.0,2548,2548,False,0,,,0,,,18,14,American Restaurant,American Restaurant
+193,29,638,3151,3.0,638,3151,False,0,,,0,,,5,7,Food & Drink Shop,Salad Place
+194,29,981,2173,3.0,981,2173,False,0,,,0,,,9,9,Bar,Fair
+195,29,2575,1675,3.0,2575,1675,False,0,,,0,,,10,11,Building,Bar
+196,29,565,1512,2.0,565,1512,False,0,,,0,,,43,40,Medical Center,Mall
+197,29,2287,1277,4.0,2287,1277,False,0,,,0,,,7,8,American Restaurant,American Restaurant
+198,29,586,586,0.0,586,586,False,0,,,0,,,4,4,Antique Shop,Antique Shop
+199,29,2591,962,4.0,2591,962,False,0,,,0,,,14,14,Home (private),Deli / Bodega
+200,29,998,1977,3.0,998,1977,False,0,,,0,,,6,6,American Restaurant,General Entertainment
+201,29,2593,1649,3.0,2593,1649,False,0,,,0,,,16,13,Home (private),Bar
+202,28,917,670,2.0,917,670,False,0,,,0,,,15,11,Music Venue,Bar
+203,28,3994,2604,3.0,3994,2604,False,0,,,0,,,5,7,Office,Home (private)
+204,29,45,47,1.0,45,47,True,6,27.0,0.048070075487822245,249,3.0,1.2048192771084338,111,115,Airport,Airport
+205,29,2616,2616,0.0,2616,2616,False,0,,,0,,,12,13,Office,Office
+206,28,120,730,3.0,120,730,False,0,,,0,,,24,26,Other Great Outdoors,Bar
+207,29,2635,2635,0.0,2635,2635,False,0,,,0,,,2,2,Home (private),Home (private)
+208,29,2638,2639,1.0,2638,2639,True,1,1316.0,2.3429710867397806,4,4.0,100.0,2,2,Home (private),Department Store
+209,29,2647,172,2.0,2647,172,False,0,,,0,,,197,181,Home (private),Park
+210,29,172,2653,2.0,172,2653,False,0,,,0,,,2,3,Park,Building
+211,29,2657,2463,4.0,2657,2463,False,0,,,0,,,10,9,Office,American Restaurant
+212,29,2660,2660,0.0,2660,2660,False,0,,,0,,,5,7,Music Venue,Music Venue
+213,29,2665,2663,2.0,2665,2663,False,0,,,0,,,4,5,Building,Bank
+214,29,2667,2669,2.0,2667,2669,False,0,,,0,,,3,3,Building,Bakery
+215,29,2484,1636,3.0,2484,1636,False,0,,,0,,,12,11,Bar,Bar
+216,28,2200,1931,2.0,2200,1931,False,0,,,0,,,25,22,Vegetarian / Vegan Restaurant,Gym / Fitness Center
+217,29,2690,1210,3.0,2690,1210,False,0,,,0,,,16,16,Food & Drink Shop,Department Store
+218,29,2696,1538,4.0,2696,1538,False,0,,,0,,,18,15,Gym / Fitness Center,Neighborhood
+219,29,45,244,1.0,45,244,True,11,6.0,0.010682238997293833,249,1.0,0.4016064257028112,230,242,Airport,Airport
+220,29,2617,502,3.0,2617,502,False,0,,,0,,,16,17,Other Great Outdoors,Gym / Fitness Center
+221,29,225,225,0.0,225,225,False,0,,,0,,,54,54,Park,Park
+222,29,216,1288,3.0,216,1288,False,0,,,0,,,22,18,Pizza Place,Gym / Fitness Center
+223,29,2718,2718,0.0,2718,2718,False,0,,,0,,,12,11,Gym / Fitness Center,Gym / Fitness Center
+224,29,2062,2599,3.0,2062,2599,False,0,,,0,,,8,7,Bar,Bar
+225,29,2735,1732,1.0,2735,1732,True,1,1316.0,2.3429710867397806,4,3.0,75.0,15,18,Building,Subway
+226,29,220,1967,3.0,220,1967,False,0,,,0,,,17,18,Art Gallery,Concert Hall
+227,29,975,3172,3.0,975,3172,False,0,,,0,,,6,6,American Restaurant,Bar
+228,29,2577,2747,2.0,2577,2747,False,0,,,0,,,12,14,Department Store,University
+229,29,1707,2065,3.0,1707,2065,False,0,,,0,,,8,7,Sandwich Place,Burger Joint
+230,29,16,5,2.0,16,5,False,0,,,0,,,56,57,Train Station,Subway
+231,29,2775,2770,2.0,2775,2770,False,0,,,0,,,8,6,Gas Station / Garage,Caribbean Restaurant
+232,29,2777,2068,4.0,2777,2068,False,0,,,0,,,5,5,Office,Music Venue
+233,29,666,1148,3.0,666,1148,False,0,,,0,,,5,5,Burrito Place,Thai Restaurant
+234,29,2784,2784,0.0,2784,2784,False,0,,,0,,,4,4,Gym / Fitness Center,Gym / Fitness Center
+235,29,45,45,0.0,45,45,False,0,,,0,,,237,249,Airport,Airport
+236,28,23,492,1.0,23,492,True,1,1316.0,2.3429710867397806,61,35.0,57.377049180327866,134,142,Subway,Road
+237,29,1594,2810,3.0,1594,2810,False,0,,,0,,,18,18,Sushi Restaurant,Garden
+238,29,2813,3022,3.0,2813,3022,False,0,,,0,,,11,14,Office,Office
+239,29,2819,856,3.0,2819,856,False,0,,,0,,,27,29,Home (private),Coffee Shop
+240,29,2280,2284,1.0,2280,2284,True,1,1316.0,2.3429710867397806,13,9.0,69.23076923076923,9,17,Other Great Outdoors,Park
+241,29,614,268,3.0,614,268,False,0,,,0,,,15,14,Coffee Shop,Coffee Shop
+242,29,512,45,2.0,512,45,False,0,,,0,,,237,249,Bar,Airport
+243,29,2535,2583,4.0,2535,2583,False,0,,,0,,,11,11,French Restaurant,Bar
+244,29,2833,2833,0.0,2833,2833,False,0,,,0,,,13,9,Gym / Fitness Center,Gym / Fitness Center
+245,29,2837,2712,1.0,2837,2712,True,1,1316.0,2.3429710867397806,4,1.0,25.0,8,6,Deli / Bodega,Italian Restaurant
+246,29,2840,2840,0.0,2840,2840,False,0,,,0,,,12,19,Office,Office
+247,29,2851,1429,2.0,2851,1429,False,0,,,0,,,21,26,Subway,Burger Joint
+248,29,2400,2717,3.0,2400,2717,False,0,,,0,,,12,11,Filipino Restaurant,Bar
+249,29,1207,45,2.0,1207,45,False,0,,,0,,,237,249,Coffee Shop,Airport
+250,29,2888,2884,1.0,2888,2884,True,1,1316.0,2.3429710867397806,7,1.0,14.285714285714285,9,8,College Academic Building,Tattoo Parlor
+251,29,1939,1394,2.0,1939,1394,False,0,,,0,,,12,12,Office,Mexican Restaurant
+252,29,2056,245,3.0,2056,245,False,0,,,0,,,20,20,Hotel,Coffee Shop
+253,29,2779,2390,4.0,2779,2390,False,0,,,0,,,6,5,College & University,Bridge
+254,29,689,436,3.0,689,436,False,0,,,0,,,16,13,Stadium,Coffee Shop
+255,29,2755,3864,3.0,2755,3864,False,0,,,0,,,4,4,Train Station,Electronics Store
+256,29,2915,27,1.0,2915,27,True,1,1316.0,2.3429710867397806,7,1.0,14.285714285714285,289,265,Office,Train Station
+257,29,2918,2920,1.0,2918,2920,True,1,1316.0,2.3429710867397806,11,8.0,72.72727272727273,5,6,Residential Building (Apartment / Condo),Home (private)
+258,29,1670,2925,2.0,1670,2925,False,0,,,0,,,17,16,Coffee Shop,Gym / Fitness Center
+259,29,2931,244,1.0,2931,244,True,1,1316.0,2.3429710867397806,17,7.0,41.17647058823529,230,242,Neighborhood,Airport
+260,29,1412,2935,3.0,1412,2935,False,0,,,0,,,13,10,Bookstore,Church
+261,29,2971,1012,3.0,2971,1012,False,0,,,0,,,8,9,General Travel,Smoke Shop
+262,29,4463,4463,0.0,4463,4463,False,0,,,0,,,2,1,Gym / Fitness Center,Gym / Fitness Center
+263,29,1854,733,3.0,1854,733,False,0,,,0,,,16,17,Food & Drink Shop,Coffee Shop
+264,29,1673,244,3.0,1673,244,False,0,,,0,,,230,242,American Restaurant,Airport
+265,29,2707,2707,0.0,2707,2707,False,0,,,0,,,26,28,Gym / Fitness Center,Gym / Fitness Center
+266,29,976,1554,3.0,976,1554,False,0,,,0,,,24,29,American Restaurant,Gym / Fitness Center
+267,29,62,896,3.0,62,896,False,0,,,0,,,13,13,Beer Garden,Gym / Fitness Center
+268,29,2584,2997,1.0,2584,2997,True,1,1316.0,2.3429710867397806,20,2.0,10.0,5,5,City,Gym / Fitness Center
+269,29,546,485,1.0,546,485,True,2,277.0,0.4931633670417319,38,1.0,2.631578947368421,87,83,Food & Drink Shop,Plaza
+270,29,2164,1434,2.0,2164,1434,False,0,,,0,,,19,21,Bagel Shop,Bar
+271,29,569,2161,3.0,569,2161,False,0,,,0,,,5,5,Bar,Café
+272,29,3020,3018,2.0,3020,3018,False,0,,,0,,,6,6,Gym / Fitness Center,Tea Room
+273,29,3022,3022,0.0,3022,3022,False,0,,,0,,,11,14,Office,Office
+274,29,3027,3026,1.0,3027,3026,True,1,1316.0,2.3429710867397806,4,1.0,25.0,3,2,Miscellaneous Shop,Coffee Shop
+275,29,3030,3030,0.0,3030,3030,False,0,,,0,,,10,9,Office,Office
+276,29,2050,2535,4.0,2050,2535,False,0,,,0,,,6,7,Bar,French Restaurant
+277,29,3038,3212,3.0,3038,3212,False,0,,,0,,,8,8,Residential Building (Apartment / Condo),American Restaurant
+278,29,1775,3043,3.0,1775,3043,False,0,,,0,,,2,3,Airport,Home (private)
+279,29,2228,3048,2.0,2228,3048,False,0,,,0,,,9,8,Coffee Shop,Coffee Shop
+280,29,1044,895,3.0,1044,895,False,0,,,0,,,6,6,Gym / Fitness Center,Park
+281,29,349,3059,1.0,349,3059,True,1,1316.0,2.3429710867397806,14,13.0,92.85714285714286,10,9,Medical Center,Medical Center
+282,29,3091,3065,2.0,3091,3065,False,0,,,0,,,15,23,Garden,Pizza Place
+283,29,3094,3094,0.0,3094,3094,False,0,,,0,,,2,2,Home (private),Home (private)
+284,29,479,2452,2.0,479,2452,False,0,,,0,,,8,10,Bar,Bar
+285,29,3099,3099,0.0,3099,3099,False,0,,,0,,,5,10,Home (private),Home (private)
+286,29,56,523,2.0,56,523,False,0,,,0,,,154,164,Electronics Store,Stadium
+287,29,3109,556,3.0,3109,556,False,0,,,0,,,46,48,Miscellaneous Shop,Movie Theater
+288,29,1223,951,1.0,1223,951,True,1,1316.0,2.3429710867397806,10,7.0,70.0,6,5,Neighborhood,Road
+289,29,1862,47,1.0,1862,47,True,1,1316.0,2.3429710867397806,13,8.0,61.53846153846154,111,115,Train Station,Airport
+290,29,214,30,1.0,214,30,True,3,104.0,0.18515880928642645,94,2.0,2.127659574468085,190,191,Park,Plaza
+291,29,137,367,1.0,137,367,True,8,17.0,0.03026634382566586,412,2.0,0.48543689320388345,53,58,Train Station,Train Station
+292,29,3987,3126,3.0,3987,3126,False,0,,,0,,,8,9,Coffee Shop,Gym / Fitness Center
+293,27,386,1320,3.0,386,1320,False,0,,,0,,,5,5,Movie Theater,Chinese Restaurant
+294,29,1769,2976,4.0,1769,2976,False,0,,,0,,,10,10,Bar,Bar
+295,28,3141,3136,1.0,3141,3136,True,1,1316.0,2.3429710867397806,6,3.0,50.0,22,11,Gym / Fitness Center,Train Station
+296,29,3493,80,3.0,3493,80,False,0,,,0,,,24,19,Gym / Fitness Center,Food & Drink Shop
+297,29,3146,3146,0.0,3146,3146,False,0,,,0,,,3,8,Office,Office
+298,29,3151,3150,1.0,3151,3150,True,1,1316.0,2.3429710867397806,7,4.0,57.14285714285714,11,12,Salad Place,Office
+299,29,3158,2025,1.0,3158,2025,True,1,1316.0,2.3429710867397806,9,6.0,66.66666666666666,5,3,Home (private),Park
+300,29,3169,3164,1.0,3169,3164,True,1,1316.0,2.3429710867397806,5,3.0,60.0,6,6,High School,Home (private)
+301,29,3086,331,4.0,3086,331,False,0,,,0,,,14,14,Movie Theater,Taco Place
+302,29,567,567,0.0,567,567,False,0,,,0,,,23,21,Gym / Fitness Center,Gym / Fitness Center
+303,29,504,2831,4.0,504,2831,False,0,,,0,,,4,4,Burger Joint,Coffee Shop
+304,29,2032,1412,2.0,2032,1412,False,0,,,0,,,34,33,Electronics Store,Bookstore
+305,29,2932,3183,1.0,2932,3183,True,1,1316.0,2.3429710867397806,21,6.0,28.57142857142857,10,7,Food & Drink Shop,Office
+306,29,3185,10,1.0,3185,10,True,1,1316.0,2.3429710867397806,5,1.0,20.0,9,8,Office,Coffee Shop
+307,29,1727,1352,2.0,1727,1352,False,0,,,0,,,15,14,Other Great Outdoors,Electronics Store
+308,29,1932,3210,3.0,1932,3210,False,0,,,0,,,10,10,Gym / Fitness Center,Cuban Restaurant
+309,29,2279,3215,2.0,2279,3215,False,0,,,0,,,8,6,Park,Café
+310,29,3222,3220,1.0,3222,3220,True,1,1316.0,2.3429710867397806,8,2.0,25.0,3,4,Other Great Outdoors,Government Building
+311,29,2401,1543,3.0,2401,1543,False,0,,,0,,,16,18,Bar,Bar
+312,29,3241,3235,1.0,3241,3235,True,1,1316.0,2.3429710867397806,10,2.0,20.0,7,11,Deli / Bodega,Deli / Bodega
+313,29,137,3262,1.0,137,3262,True,1,1316.0,2.3429710867397806,412,194.0,47.0873786407767,7,7,Train Station,Residential Building (Apartment / Condo)
+314,29,967,3264,4.0,967,3264,False,0,,,0,,,3,5,Bar,Gas Station / Garage
+315,29,3268,3269,1.0,3268,3269,True,1,1316.0,2.3429710867397806,12,6.0,50.0,12,13,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+316,29,2497,224,4.0,2497,224,False,0,,,0,,,15,16,Bar,Mexican Restaurant
+317,29,4457,1831,3.0,4457,1831,False,0,,,0,,,12,16,Fast Food Restaurant,Subway
+318,29,3301,3301,0.0,3301,3301,False,0,,,0,,,14,13,Coffee Shop,Coffee Shop
+319,29,3309,45,3.0,3309,45,False,0,,,0,,,237,249,Gym / Fitness Center,Airport
+320,29,3313,3312,1.0,3313,3312,True,1,1316.0,2.3429710867397806,8,3.0,37.5,9,4,Office,Food & Drink Shop
+321,29,3318,3324,1.0,3318,3324,True,1,1316.0,2.3429710867397806,7,6.0,85.71428571428571,23,16,Plaza,Road
+322,29,679,1435,3.0,679,1435,False,0,,,0,,,10,10,Movie Theater,Sandwich Place
+323,29,689,2710,2.0,689,2710,False,0,,,0,,,12,12,Stadium,Gym / Fitness Center
+324,29,4305,1984,4.0,4305,1984,False,0,,,0,,,10,10,General Entertainment,Theater
+325,29,4496,253,5.0,4496,253,False,0,,,0,,,9,8,Other Great Outdoors,Other Great Outdoors
+326,29,3341,809,1.0,3341,809,True,1,1316.0,2.3429710867397806,18,7.0,38.88888888888889,11,12,Home (private),Subway
+327,29,1580,1580,0.0,1580,1580,False,0,,,0,,,12,15,Office,Office
+328,29,2499,137,1.0,2499,137,True,2,277.0,0.4931633670417319,17,1.0,5.88235294117647,423,412,Bar,Train Station
+329,29,1198,643,3.0,1198,643,False,0,,,0,,,11,11,Food & Drink Shop,Bar
+330,29,3020,338,3.0,3020,338,False,0,,,0,,,10,10,Gym / Fitness Center,Bar
+331,29,3365,3369,1.0,3365,3369,True,1,1316.0,2.3429710867397806,10,10.0,100.0,4,9,Home (private),Bar
+332,28,3375,1932,1.0,3375,1932,True,1,1316.0,2.3429710867397806,5,1.0,20.0,32,37,Office,Gym / Fitness Center
+333,29,1604,3380,3.0,1604,3380,False,0,,,0,,,9,9,Coffee Shop,Bar
+334,29,2812,253,3.0,2812,253,False,0,,,0,,,9,8,American Restaurant,Other Great Outdoors
+335,29,2924,2090,3.0,2924,2090,False,0,,,0,,,7,8,Coffee Shop,Bar
+336,29,2145,1506,4.0,2145,1506,False,0,,,0,,,14,16,High School,Bridge
+337,29,1171,223,1.0,1171,223,True,1,1316.0,2.3429710867397806,18,4.0,22.22222222222222,51,54,Event Space,Market
+338,29,3395,3397,1.0,3395,3397,True,1,1316.0,2.3429710867397806,8,6.0,75.0,4,3,Food & Drink Shop,Gym / Fitness Center
+339,29,2048,702,3.0,2048,702,False,0,,,0,,,5,5,Office,Bar
+340,29,3399,689,4.0,3399,689,False,0,,,0,,,42,43,Beach,Stadium
+341,29,87,137,2.0,87,137,False,0,,,0,,,423,412,Train Station,Train Station
+342,29,3407,3408,2.0,3407,3408,False,0,,,0,,,3,3,Garden,Rental Car Location
+343,29,1230,3410,1.0,1230,3410,True,1,1316.0,2.3429710867397806,14,6.0,42.857142857142854,8,6,Mall,Light Rail
+344,29,2893,3417,4.0,2893,3417,False,0,,,0,,,12,19,Subway,Deli / Bodega
+345,29,2727,3435,1.0,2727,3435,True,1,1316.0,2.3429710867397806,11,3.0,27.27272727272727,6,3,Food & Drink Shop,Gas Station / Garage
+346,29,3442,3446,2.0,3442,3446,False,0,,,0,,,8,6,Convenience Store,Home (private)
+347,29,3451,1955,4.0,3451,1955,False,0,,,0,,,8,8,Vietnamese Restaurant,Food & Drink Shop
+348,29,2083,689,3.0,2083,689,False,0,,,0,,,42,43,Hot Dog Joint,Stadium
+349,29,3457,3281,2.0,3457,3281,False,0,,,0,,,13,12,Office,Coffee Shop
+350,29,3468,3461,2.0,3468,3461,False,0,,,0,,,5,5,Gym / Fitness Center,Building
+351,29,75,3476,1.0,75,3476,True,1,1316.0,2.3429710867397806,188,58.0,30.851063829787233,13,8,Bus Station,Home (private)
+352,29,239,2165,3.0,239,2165,False,0,,,0,,,13,14,Stadium,Gym / Fitness Center
+353,29,1554,3108,1.0,1554,3108,True,1,1316.0,2.3429710867397806,29,20.0,68.96551724137932,15,16,Gym / Fitness Center,Coffee Shop
+354,29,75,47,1.0,75,47,True,1,1316.0,2.3429710867397806,188,90.0,47.87234042553192,111,115,Bus Station,Airport
+355,28,3496,3496,0.0,3496,3496,False,0,,,0,,,2,1,Office,Office
+356,29,2284,2284,0.0,2284,2284,False,0,,,0,,,9,17,Park,Park
+357,29,3499,112,2.0,3499,112,False,0,,,0,,,6,7,Medical Center,Subway
+358,29,3502,760,2.0,3502,760,False,0,,,0,,,12,11,Beach,Road
+359,29,2175,1365,2.0,2175,1365,False,0,,,0,,,17,17,Gym / Fitness Center,Coffee Shop
+360,29,3505,2155,3.0,3505,2155,False,0,,,0,,,12,13,Office,Bar
+361,29,45,45,0.0,45,45,False,0,,,0,,,237,249,Airport,Airport
+362,29,3509,3509,0.0,3509,3509,False,0,,,0,,,3,2,Building,Building
+363,29,3517,3513,1.0,3517,3513,True,1,1316.0,2.3429710867397806,2,2.0,100.0,7,7,Moving Target,Home (private)
+364,29,1365,798,3.0,1365,798,False,0,,,0,,,14,13,Coffee Shop,Gym / Fitness Center
+365,29,3522,1578,2.0,3522,1578,False,0,,,0,,,11,11,Bar,Camera Store
+366,29,980,31,3.0,980,31,False,0,,,0,,,15,17,Mexican Restaurant,Coffee Shop
+367,29,3525,94,3.0,3525,94,False,0,,,0,,,47,42,Office,Mall
+368,29,178,86,2.0,178,86,False,0,,,0,,,95,99,Gym / Fitness Center,Movie Theater
+369,29,3531,244,3.0,3531,244,False,0,,,0,,,230,242,Road,Airport
+370,29,637,917,1.0,637,917,True,1,1316.0,2.3429710867397806,36,28.0,77.77777777777779,70,71,Concert Hall,Music Venue
+371,29,2405,198,3.0,2405,198,False,0,,,0,,,17,17,Bakery,Italian Restaurant
+372,29,3539,3540,1.0,3539,3540,True,1,1316.0,2.3429710867397806,7,5.0,71.42857142857143,5,5,Bar,Bar
+373,29,906,2132,3.0,906,2132,False,0,,,0,,,8,8,Historic Site,Bar
+374,29,569,1158,3.0,569,1158,False,0,,,0,,,9,8,Bar,Museum
+375,29,75,3549,2.0,75,3549,False,0,,,0,,,49,43,Bus Station,Gym / Fitness Center
+376,29,812,1678,3.0,812,1678,False,0,,,0,,,34,35,Eastern European Restaurant,Bar
+377,29,3553,3553,0.0,3553,3553,False,0,,,0,,,5,4,Post Office,Post Office
+378,29,3556,3556,0.0,3556,3556,False,0,,,0,,,12,11,Office,Office
+379,29,4360,3574,3.0,4360,3574,False,0,,,0,,,7,5,Neighborhood,Road
+380,29,45,45,0.0,45,45,False,0,,,0,,,237,249,Airport,Airport
+381,29,3577,3579,1.0,3577,3579,True,1,1316.0,2.3429710867397806,14,5.0,35.714285714285715,4,4,Bookstore,Office
+382,29,3585,3585,0.0,3585,3585,False,0,,,0,,,5,7,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+383,29,2437,1690,3.0,2437,1690,False,0,,,0,,,10,10,Food & Drink Shop,Music Venue
+384,29,3587,3587,0.0,3587,3587,False,0,,,0,,,4,5,Building,Building
+385,29,1731,3590,3.0,1731,3590,False,0,,,0,,,7,8,Coffee Shop,College Academic Building
+386,29,3592,3592,0.0,3592,3592,False,0,,,0,,,9,5,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+387,29,991,502,3.0,991,502,False,0,,,0,,,16,17,Arcade,Gym / Fitness Center
+388,29,3602,3603,1.0,3602,3603,True,1,1316.0,2.3429710867397806,4,1.0,25.0,4,3,Home (private),Home (private)
+389,29,92,3531,3.0,92,3531,False,0,,,0,,,5,4,Food & Drink Shop,Road
+390,29,3608,3883,3.0,3608,3883,False,0,,,0,,,4,6,Office,Coffee Shop
+391,29,3613,157,1.0,3613,157,True,2,277.0,0.4931633670417319,5,1.0,20.0,58,57,Train Station,Train Station
+392,29,3616,1813,1.0,3616,1813,True,1,1316.0,2.3429710867397806,10,2.0,20.0,24,16,Tanning Salon,Coffee Shop
+393,29,3325,3325,0.0,3325,3325,False,0,,,0,,,18,12,Coffee Shop,Coffee Shop
+394,29,3623,3620,1.0,3623,3620,True,1,1316.0,2.3429710867397806,15,4.0,26.666666666666668,4,16,Home (private),Home (private)
+395,29,650,4902,3.0,650,4902,False,0,,,0,,,1,1,Office,Bar
+396,29,45,46,1.0,45,46,True,3,104.0,0.18515880928642645,249,4.0,1.6064257028112447,20,19,Airport,Airport
+397,29,3652,518,2.0,3652,518,False,0,,,0,,,17,19,Gym / Fitness Center,Bar
+398,29,3343,3655,1.0,3343,3655,True,1,1316.0,2.3429710867397806,14,7.0,50.0,6,9,Deli / Bodega,Office
+399,29,556,587,2.0,556,587,False,0,,,0,,,34,31,Movie Theater,Movie Theater
+400,29,3697,3684,1.0,3697,3684,True,1,1316.0,2.3429710867397806,3,1.0,33.33333333333333,12,11,Deli / Bodega,Arcade
+401,29,3701,3702,1.0,3701,3702,True,1,1316.0,2.3429710867397806,5,4.0,80.0,6,6,Office,Light Rail
+402,29,2472,2380,1.0,2472,2380,True,1,1316.0,2.3429710867397806,4,3.0,75.0,11,9,Coffee Shop,Gym / Fitness Center
+403,29,3717,3709,1.0,3717,3709,True,1,1316.0,2.3429710867397806,6,2.0,33.33333333333333,16,16,Other Great Outdoors,Drugstore / Pharmacy
+404,29,2527,2461,3.0,2527,2461,False,0,,,0,,,45,44,Office,Gym / Fitness Center
+405,29,3722,1212,2.0,3722,1212,False,0,,,0,,,20,18,Gym / Fitness Center,Airport
+406,29,2151,2502,3.0,2151,2502,False,0,,,0,,,8,8,Deli / Bodega,Coffee Shop
+407,29,145,75,2.0,145,75,False,0,,,0,,,196,188,Subway,Bus Station
+408,29,4334,2037,4.0,4334,2037,False,0,,,0,,,12,12,Coffee Shop,Food & Drink Shop
+409,29,1356,1356,0.0,1356,1356,False,0,,,0,,,11,13,Gym / Fitness Center,Gym / Fitness Center
+410,29,1940,1940,0.0,1940,1940,False,0,,,0,,,18,14,Bar,Bar
+411,29,538,55,2.0,538,55,False,0,,,0,,,34,34,Bridge,Art Museum
+412,29,2928,3758,3.0,2928,3758,False,0,,,0,,,7,6,Sushi Restaurant,College Academic Building
+413,29,239,3761,3.0,239,3761,False,0,,,0,,,5,5,Stadium,Home (private)
+414,29,3767,3770,3.0,3767,3770,False,0,,,0,,,2,3,Food & Drink Shop,Building
+415,29,3306,217,1.0,3306,217,True,1,1316.0,2.3429710867397806,15,6.0,40.0,25,27,Gym / Fitness Center,Italian Restaurant
+416,29,426,3341,3.0,426,3341,False,0,,,0,,,20,18,Bar,Home (private)
+417,29,239,1126,2.0,239,1126,False,0,,,0,,,9,8,Stadium,Burger Joint
+418,29,1840,2716,3.0,1840,2716,False,0,,,0,,,28,30,Coffee Shop,Gym / Fitness Center
+419,29,43,315,2.0,43,315,False,0,,,0,,,18,19,Seafood Restaurant,Fried Chicken Joint
+420,29,3779,3778,1.0,3779,3778,True,1,1316.0,2.3429710867397806,4,4.0,100.0,4,4,Home (private),Nursery School
+421,29,3781,3780,1.0,3781,3780,True,1,1316.0,2.3429710867397806,6,3.0,50.0,16,14,Cemetery,Bar
+422,29,3693,3693,0.0,3693,3693,False,0,,,0,,,9,11,Arts & Crafts Store,Arts & Crafts Store
+423,29,1836,45,3.0,1836,45,False,0,,,0,,,237,249,Plaza,Airport
+424,29,736,3790,1.0,736,3790,True,1,1316.0,2.3429710867397806,15,5.0,33.33333333333333,14,13,Department Store,Bus Station
+425,29,3800,1642,3.0,3800,1642,False,0,,,0,,,22,20,Theater,American Restaurant
+426,29,2483,1737,3.0,2483,1737,False,0,,,0,,,29,22,Bar,Subway
+427,29,1820,3805,3.0,1820,3805,False,0,,,0,,,18,17,Bar,Office
+428,29,2377,683,4.0,2377,683,False,0,,,0,,,30,29,Bar,Electronics Store
+429,29,3730,3004,1.0,3730,3004,True,2,277.0,0.4931633670417319,7,1.0,14.285714285714285,12,11,Coffee Shop,Gym / Fitness Center
+430,29,3814,3812,1.0,3814,3812,True,1,1316.0,2.3429710867397806,4,4.0,100.0,7,7,Gift Shop,Building
+431,29,3816,2402,5.0,3816,2402,False,0,,,0,,,8,10,College Academic Building,Burger Joint
+432,29,1873,2015,3.0,1873,2015,False,0,,,0,,,8,8,Asian Restaurant,Bar
+433,29,3822,3824,1.0,3822,3824,True,1,1316.0,2.3429710867397806,14,11.0,78.57142857142857,5,6,Building,Gym / Fitness Center
+434,29,3831,3827,2.0,3831,3827,False,0,,,0,,,8,9,Sushi Restaurant,Church
+435,29,725,4771,4.0,725,4771,False,0,,,0,,,4,4,Athletic & Sport,Gym / Fitness Center
+436,29,120,843,3.0,120,843,False,0,,,0,,,16,17,Other Great Outdoors,Movie Theater
+437,29,68,27,2.0,68,27,False,0,,,0,,,289,265,Movie Theater,Train Station
+438,29,182,3847,3.0,182,3847,False,0,,,0,,,13,13,Bar,Office
+439,29,23,3855,2.0,23,3855,False,0,,,0,,,9,9,Subway,Miscellaneous Shop
+440,29,1002,3856,1.0,1002,3856,True,1,1316.0,2.3429710867397806,9,5.0,55.55555555555556,8,8,City,Other Great Outdoors
+441,29,2517,536,2.0,2517,536,False,0,,,0,,,5,5,Gym / Fitness Center,Coffee Shop
+442,29,1426,3330,3.0,1426,3330,False,0,,,0,,,12,13,Hobby Shop,Bar
+443,29,3860,3861,1.0,3860,3861,True,1,1316.0,2.3429710867397806,9,2.0,22.22222222222222,5,5,Train Station,Gas Station / Garage
+444,29,1167,1283,2.0,1167,1283,False,0,,,0,,,6,6,Train Station,Bookstore
+445,29,3871,3871,0.0,3871,3871,False,0,,,0,,,2,1,Elementary School,Elementary School
+446,29,488,1990,3.0,488,1990,False,0,,,0,,,9,9,Ice Cream Shop,Building
+447,29,1122,3878,1.0,1122,3878,True,1,1316.0,2.3429710867397806,26,18.0,69.23076923076923,22,18,Bar,Gym / Fitness Center
+448,29,114,3880,1.0,114,3880,True,1,1316.0,2.3429710867397806,132,85.0,64.39393939393939,12,7,Subway,Home (private)
+449,29,3538,981,2.0,3538,981,False,0,,,0,,,15,15,Bar,Bar
+450,29,518,639,3.0,518,639,False,0,,,0,,,7,7,Bar,Café
+451,29,3884,2683,3.0,3884,2683,False,0,,,0,,,12,11,Office,Gym / Fitness Center
+452,29,137,3885,1.0,137,3885,True,1,1316.0,2.3429710867397806,412,252.0,61.165048543689316,5,6,Train Station,Building
+453,29,3890,3887,1.0,3890,3887,True,1,1316.0,2.3429710867397806,8,2.0,25.0,8,10,Ice Cream Shop,Clothing Store
+454,29,3892,3892,0.0,3892,3892,False,0,,,0,,,8,4,Gym / Fitness Center,Gym / Fitness Center
+455,29,100,3896,2.0,100,3896,False,0,,,0,,,5,5,Subway,Spa / Massage
+456,29,974,3902,1.0,974,3902,True,1,1316.0,2.3429710867397806,34,11.0,32.35294117647059,7,7,Park,Office
+457,29,75,75,0.0,75,75,False,0,,,0,,,196,188,Bus Station,Bus Station
+458,29,3906,3906,0.0,3906,3906,False,0,,,0,,,6,6,Home (private),Home (private)
+459,29,1341,3907,2.0,1341,3907,False,0,,,0,,,13,13,Subway,Miscellaneous Shop
+460,29,587,3456,1.0,587,3456,True,1,1316.0,2.3429710867397806,31,15.0,48.38709677419355,15,19,Movie Theater,BBQ Joint
+461,29,244,244,0.0,244,244,False,0,,,0,,,230,242,Airport,Airport
+462,29,3912,2751,1.0,3912,2751,True,1,1316.0,2.3429710867397806,19,9.0,47.368421052631575,25,20,Home (private),Department Store
+463,29,1326,3308,3.0,1326,3308,False,0,,,0,,,9,9,Coffee Shop,Gym / Fitness Center
+464,29,310,75,2.0,310,75,False,0,,,0,,,196,188,Coffee Shop,Bus Station
+465,29,3926,1957,3.0,3926,1957,False,0,,,0,,,7,8,Bar,Music Venue
+466,29,929,3928,1.0,929,3928,True,1,1316.0,2.3429710867397806,17,12.0,70.58823529411765,10,7,Bar,Home (private)
+467,29,239,137,1.0,239,137,True,5,41.0,0.07299529981484118,94,1.0,1.0638297872340425,423,412,Stadium,Train Station
+468,29,3937,3937,0.0,3937,3937,False,0,,,0,,,1,1,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+469,28,478,1767,3.0,478,1767,False,0,,,0,,,26,25,Plaza,Gym / Fitness Center
+470,29,2207,3944,3.0,2207,3944,False,0,,,0,,,6,3,Neighborhood,Home (private)
+471,26,2273,456,4.0,2273,456,False,0,,,0,,,8,9,Subway,Drugstore / Pharmacy
+472,29,3952,2380,3.0,3952,2380,False,0,,,0,,,11,9,Gym / Fitness Center,Gym / Fitness Center
+473,29,3955,45,2.0,3955,45,False,0,,,0,,,237,249,Gym / Fitness Center,Airport
+474,29,3956,2749,2.0,3956,2749,False,0,,,0,,,30,40,Home (private),Movie Theater
+475,29,3959,3959,0.0,3959,3959,False,0,,,0,,,10,11,Bar,Bar
+476,25,23,3961,2.0,23,3961,False,0,,,0,,,14,11,Subway,Home (private)
+477,29,3975,114,3.0,3975,114,False,0,,,0,,,133,132,Home (private),Subway
+478,29,3977,3978,1.0,3977,3978,True,1,1316.0,2.3429710867397806,21,1.0,4.761904761904762,16,17,Government Building,Home (private)
+479,29,1678,1553,2.0,1678,1553,False,0,,,0,,,36,37,Bar,Electronics Store
+480,29,3989,3989,0.0,3989,3989,False,0,,,0,,,5,4,Home (private),Home (private)
+481,29,2894,3994,4.0,2894,3994,False,0,,,0,,,14,15,Mexican Restaurant,Office
+482,29,1643,3997,1.0,1643,3997,True,1,1316.0,2.3429710867397806,17,12.0,70.58823529411765,8,10,Coffee Shop,Hardware Store
+483,29,4004,1726,3.0,4004,1726,False,0,,,0,,,22,28,Residential Building (Apartment / Condo),Coffee Shop
+484,29,1465,1465,0.0,1465,1465,False,0,,,0,,,23,24,Train Station,Train Station
+485,29,239,2575,3.0,239,2575,False,0,,,0,,,6,5,Stadium,Building
+486,29,3251,335,3.0,3251,335,False,0,,,0,,,20,18,Bakery,Gym / Fitness Center
+487,29,967,2692,4.0,967,2692,False,0,,,0,,,7,6,Bar,Building
+488,29,4011,4013,1.0,4011,4013,True,1,1316.0,2.3429710867397806,5,2.0,40.0,2,4,Home (private),Home (private)
+489,29,4016,2249,1.0,4016,2249,True,1,1316.0,2.3429710867397806,6,6.0,100.0,4,5,Miscellaneous Shop,Chinese Restaurant
+490,29,4020,4020,0.0,4020,4020,False,0,,,0,,,9,8,College Academic Building,College Academic Building
+491,29,4022,4022,0.0,4022,4022,False,0,,,0,,,9,8,Office,Office
+492,29,1309,2436,4.0,1309,2436,False,0,,,0,,,9,9,Theater,Gym / Fitness Center
+493,29,4028,2206,1.0,4028,2206,True,1,1316.0,2.3429710867397806,5,3.0,60.0,20,18,Moving Target,Neighborhood
+494,27,736,3793,1.0,736,3793,True,1,1316.0,2.3429710867397806,15,12.0,80.0,6,6,Department Store,Department Store
+495,28,170,232,3.0,170,232,False,0,,,0,,,19,19,Food & Drink Shop,Neighborhood
+496,29,1819,2987,2.0,1819,2987,False,0,,,0,,,11,14,Sandwich Place,Mexican Restaurant
+497,29,1229,4039,3.0,1229,4039,False,0,,,0,,,15,11,Movie Theater,Medical Center
+498,29,1613,778,3.0,1613,778,False,0,,,0,,,15,15,Convention Center,Chinese Restaurant
+499,29,4043,3188,2.0,4043,3188,False,0,,,0,,,6,5,Subway,Fast Food Restaurant
+500,29,4045,4045,0.0,4045,4045,False,0,,,0,,,16,15,Coffee Shop,Coffee Shop
+501,29,7,4050,3.0,7,4050,False,0,,,0,,,2,5,Bridge,Home (private)
+502,29,2503,1855,2.0,2503,1855,False,0,,,0,,,14,13,Bar,Seafood Restaurant
+503,29,4058,1228,2.0,4058,1228,False,0,,,0,,,27,31,School,Stadium
+504,28,4061,4061,0.0,4061,4061,False,0,,,0,,,4,4,Gym / Fitness Center,Gym / Fitness Center
+505,29,1675,697,3.0,1675,697,False,0,,,0,,,22,25,Bar,Coffee Shop
+506,29,118,4031,4.0,118,4031,False,0,,,0,,,4,4,Bus Station,Fast Food Restaurant
+507,29,627,3432,4.0,627,3432,False,0,,,0,,,8,8,BBQ Joint,Burger Joint
+508,28,1550,1044,3.0,1550,1044,False,0,,,0,,,38,29,Office,Gym / Fitness Center
+509,29,513,86,2.0,513,86,False,0,,,0,,,95,99,Italian Restaurant,Movie Theater
+510,29,234,592,2.0,234,592,False,0,,,0,,,3,3,Hotel,Event Space
+511,29,2692,2692,0.0,2692,2692,False,0,,,0,,,7,6,Building,Building
+512,29,2699,4072,1.0,2699,4072,True,1,1316.0,2.3429710867397806,17,6.0,35.294117647058826,4,8,Coffee Shop,Office
+513,29,1911,2928,3.0,1911,2928,False,0,,,0,,,7,7,Gastropub,Sushi Restaurant
+514,29,320,3870,2.0,320,3870,False,0,,,0,,,6,6,Convention Center,Clothing Store
+515,29,546,4074,2.0,546,4074,False,0,,,0,,,10,14,Food & Drink Shop,Office
+516,29,1398,1228,3.0,1398,1228,False,0,,,0,,,27,31,Seafood Restaurant,Stadium
+517,29,39,546,2.0,39,546,False,0,,,0,,,29,38,Department Store,Food & Drink Shop
+518,29,4077,3409,1.0,4077,3409,True,1,1316.0,2.3429710867397806,17,1.0,5.88235294117647,10,12,Bridge,Neighborhood
+519,29,2707,2703,1.0,2707,2703,True,1,1316.0,2.3429710867397806,28,19.0,67.85714285714286,20,18,Gym / Fitness Center,Gym / Fitness Center
+520,29,4082,4083,1.0,4082,4083,True,1,1316.0,2.3429710867397806,7,6.0,85.71428571428571,4,4,Building,Pizza Place
+521,29,4089,4089,0.0,4089,4089,False,0,,,0,,,2,3,Office,Office
+522,29,2169,2836,3.0,2169,2836,False,0,,,0,,,11,10,Bar,Asian Restaurant
+523,28,4092,4092,0.0,4092,4092,False,0,,,0,,,8,7,Home (private),Home (private)
+524,29,717,1668,1.0,717,1668,True,1,1316.0,2.3429710867397806,17,5.0,29.411764705882355,55,57,Department Store,Food & Drink Shop
+525,29,1680,17,1.0,1680,17,True,1,1316.0,2.3429710867397806,8,5.0,62.5,92,99,Subway,Department Store
+526,29,4097,2549,2.0,4097,2549,False,0,,,0,,,6,8,Salon / Barbershop,Cuban Restaurant
+527,29,4100,750,1.0,4100,750,True,1,1316.0,2.3429710867397806,23,2.0,8.695652173913043,21,18,Home (private),Road
+528,29,424,1782,4.0,424,1782,False,0,,,0,,,7,7,University,Coffee Shop
+529,29,4108,4107,1.0,4108,4107,True,1,1316.0,2.3429710867397806,3,1.0,33.33333333333333,3,3,Parking,Airport
+530,29,4118,4113,1.0,4118,4113,True,1,1316.0,2.3429710867397806,8,3.0,37.5,6,7,Road,Gas Station / Garage
+531,29,315,2537,2.0,315,2537,False,0,,,0,,,9,9,Fried Chicken Joint,Café
+532,29,1537,676,3.0,1537,676,False,0,,,0,,,7,9,American Restaurant,Clothing Store
+533,29,2578,4123,1.0,2578,4123,True,1,1316.0,2.3429710867397806,15,5.0,33.33333333333333,5,5,Coffee Shop,Park
+534,29,2261,4127,3.0,2261,4127,False,0,,,0,,,3,3,Train Station,Medical Center
+535,29,1776,670,3.0,1776,670,False,0,,,0,,,15,11,Mexican Restaurant,Bar
+536,29,4134,6,1.0,4134,6,True,1,1316.0,2.3429710867397806,2,1.0,50.0,51,50,Building,Ferry
+537,29,4136,4140,1.0,4136,4140,True,1,1316.0,2.3429710867397806,7,6.0,85.71428571428571,10,9,Bus Station,Home (private)
+538,29,592,857,4.0,592,857,False,0,,,0,,,22,23,Event Space,Hotel
+539,29,4144,4143,1.0,4144,4143,True,1,1316.0,2.3429710867397806,8,3.0,37.5,4,6,Bookstore,Coffee Shop
+540,29,4148,4150,1.0,4148,4150,True,1,1316.0,2.3429710867397806,12,4.0,33.33333333333333,22,11,Arts & Crafts Store,Home (private)
+541,29,1611,994,3.0,1611,994,False,0,,,0,,,63,60,Bar,Train Station
+542,29,244,244,0.0,244,244,False,0,,,0,,,230,242,Airport,Airport
+543,29,4154,2930,4.0,4154,2930,False,0,,,0,,,7,7,Sandwich Place,Diner
+544,29,55,1158,3.0,55,1158,False,0,,,0,,,9,8,Art Museum,Museum
+545,29,297,1904,3.0,297,1904,False,0,,,0,,,4,4,Park,Bakery
+546,29,2027,4158,1.0,2027,4158,True,1,1316.0,2.3429710867397806,6,5.0,83.33333333333334,3,3,Office,Home (private)
+547,29,4159,4159,0.0,4159,4159,False,0,,,0,,,3,3,Salon / Barbershop,Salon / Barbershop
+548,29,4161,178,1.0,4161,178,True,1,1316.0,2.3429710867397806,5,4.0,80.0,34,35,Bank,Gym / Fitness Center
+549,29,703,304,3.0,703,304,False,0,,,0,,,14,16,American Restaurant,French Restaurant
+550,29,4164,4164,0.0,4164,4164,False,0,,,0,,,16,11,Office,Office
+551,28,4165,4165,0.0,4165,4165,False,0,,,0,,,6,5,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+552,28,3371,1854,3.0,3371,1854,False,0,,,0,,,11,11,Food & Drink Shop,Food & Drink Shop
+553,29,159,4169,4.0,159,4169,False,0,,,0,,,15,20,Food & Drink Shop,Salon / Barbershop
+554,29,4170,1184,3.0,4170,1184,False,0,,,0,,,8,8,Office,BBQ Joint
+555,29,1225,244,2.0,1225,244,False,0,,,0,,,230,242,Bar,Airport
+556,29,4171,4171,0.0,4171,4171,False,0,,,0,,,9,11,Bakery,Bakery
+557,29,426,410,1.0,426,410,True,1,1316.0,2.3429710867397806,37,36.0,97.2972972972973,13,13,Bar,BBQ Joint
+558,29,4176,4177,2.0,4176,4177,False,0,,,0,,,6,8,Home (private),Park
+559,29,120,1881,2.0,120,1881,False,0,,,0,,,28,31,Other Great Outdoors,City
+560,29,4188,481,3.0,4188,481,False,0,,,0,,,16,14,Spanish Restaurant,Burger Joint
+561,29,3876,4202,1.0,3876,4202,True,1,1316.0,2.3429710867397806,11,10.0,90.9090909090909,4,3,Gym / Fitness Center,Home (private)
+562,29,1675,524,2.0,1675,524,False,0,,,0,,,16,14,Bar,Mall
+563,29,3538,1133,3.0,3538,1133,False,0,,,0,,,21,20,Bar,Bar
+564,29,1862,517,1.0,1862,517,True,1,1316.0,2.3429710867397806,13,5.0,38.46153846153847,48,44,Train Station,Train Station
+565,29,512,689,3.0,512,689,False,0,,,0,,,42,43,Bar,Stadium
+566,29,4210,137,1.0,4210,137,True,1,1316.0,2.3429710867397806,8,1.0,12.5,423,412,Train Station,Train Station
+567,29,4214,4218,1.0,4214,4218,True,1,1316.0,2.3429710867397806,6,3.0,50.0,5,8,Home (private),Home (private)
+568,29,522,1407,3.0,522,1407,False,0,,,0,,,10,11,Bridge,Movie Theater
+569,29,2244,1515,3.0,2244,1515,False,0,,,0,,,6,6,Food & Drink Shop,Electronics Store
+570,29,4226,4225,1.0,4226,4225,True,1,1316.0,2.3429710867397806,7,2.0,28.57142857142857,3,5,Bank,Post Office
+571,29,4229,4229,0.0,4229,4229,False,0,,,0,,,7,8,Office,Office
+572,29,164,3270,3.0,164,3270,False,0,,,0,,,10,6,Clothing Store,Mexican Restaurant
+573,29,1083,374,2.0,1083,374,False,0,,,0,,,73,70,Office,Bridge
+574,28,4231,4231,0.0,4231,4231,False,0,,,0,,,19,18,Home (private),Home (private)
+575,29,39,4305,3.0,39,4305,False,0,,,0,,,1,1,Department Store,General Entertainment
+576,26,3869,908,2.0,3869,908,False,0,,,0,,,22,17,Gym / Fitness Center,Bar
+577,29,2817,1699,4.0,2817,1699,False,0,,,0,,,10,11,Bar,Movie Theater
+578,29,1857,4238,1.0,1857,4238,True,1,1316.0,2.3429710867397806,20,7.0,35.0,6,7,Coffee Shop,Gym / Fitness Center
+579,29,2407,75,2.0,2407,75,False,0,,,0,,,196,188,Burger Joint,Bus Station
+580,29,4240,407,3.0,4240,407,False,0,,,0,,,52,52,Road,Plaza
+581,29,4242,4243,1.0,4242,4243,True,1,1316.0,2.3429710867397806,4,1.0,25.0,7,7,Residential Building (Apartment / Condo),Home (private)
+582,29,4244,4496,4.0,4244,4496,False,0,,,0,,,1,1,Medical Center,Other Great Outdoors
+583,29,4251,4351,4.0,4251,4351,False,0,,,0,,,8,12,Coffee Shop,Bar
+584,29,4253,2607,3.0,4253,2607,False,0,,,0,,,8,8,Home (private),College Academic Building
+585,29,102,99,1.0,102,99,True,4,64.0,0.11394388263780088,33,1.0,3.0303030303030303,50,47,Train Station,Train Station
+586,29,663,1212,3.0,663,1212,False,0,,,0,,,20,18,Stadium,Airport
+587,29,2482,3294,4.0,2482,3294,False,0,,,0,,,7,6,Bar,Subway
+588,29,137,182,2.0,137,182,False,0,,,0,,,13,13,Train Station,Bar
+589,29,467,4262,3.0,467,4262,False,0,,,0,,,9,8,Breakfast Spot,Home (private)
+590,29,4264,2139,1.0,4264,2139,True,1,1316.0,2.3429710867397806,13,1.0,7.6923076923076925,17,17,Bar,Food & Drink Shop
+591,29,2747,406,3.0,2747,406,False,0,,,0,,,13,15,University,Movie Theater
+592,29,1189,137,1.0,1189,137,True,1,1316.0,2.3429710867397806,13,10.0,76.92307692307693,423,412,Coffee Shop,Train Station
+593,29,4274,367,2.0,4274,367,False,0,,,0,,,53,58,Office,Train Station
+594,29,4277,4281,1.0,4277,4281,True,1,1316.0,2.3429710867397806,19,19.0,100.0,2,3,Home (private),Office
+595,29,5019,1073,4.0,5019,1073,False,0,,,0,,,17,19,Other Great Outdoors,Toy / Game Store
+596,29,2230,4285,2.0,2230,4285,False,0,,,0,,,16,15,Seafood Restaurant,Bar
+597,29,597,644,3.0,597,644,False,0,,,0,,,12,10,Pizza Place,Bar
+598,28,4293,4293,0.0,4293,4293,False,0,,,0,,,2,5,Home (private),Home (private)
+599,29,2560,2560,0.0,2560,2560,False,0,,,0,,,15,14,Asian Restaurant,Asian Restaurant
+600,29,4257,4301,1.0,4257,4301,True,1,1316.0,2.3429710867397806,12,9.0,75.0,2,4,Office,Home (private)
+601,21,4303,4303,0.0,4303,4303,False,0,,,0,,,5,6,Building,Building
+602,29,1953,2922,3.0,1953,2922,False,0,,,0,,,8,9,Clothing Store,Clothing Store
+603,29,2003,4306,4.0,2003,4306,False,0,,,0,,,9,9,BBQ Joint,Coffee Shop
+604,29,4307,4309,1.0,4307,4309,True,1,1316.0,2.3429710867397806,4,2.0,50.0,5,4,Moving Target,Bus Station
+605,29,968,2503,3.0,968,2503,False,0,,,0,,,11,11,Hotel,Bar
+606,29,4314,4316,1.0,4314,4316,True,1,1316.0,2.3429710867397806,6,6.0,100.0,3,2,Home (private),Office
+607,29,378,2377,3.0,378,2377,False,0,,,0,,,6,6,Other Great Outdoors,Bar
+608,29,4319,1630,1.0,4319,1630,True,1,1316.0,2.3429710867397806,13,5.0,38.46153846153847,11,12,Food & Drink Shop,Movie Theater
+609,29,2470,4322,4.0,2470,4322,False,0,,,0,,,12,10,Government Building,Bank
+610,29,4037,2196,3.0,4037,2196,False,0,,,0,,,25,25,Bar,Gym / Fitness Center
+611,29,2880,68,3.0,2880,68,False,0,,,0,,,65,64,Cosmetics Shop,Movie Theater
+612,29,2172,3007,4.0,2172,3007,False,0,,,0,,,8,8,Thai Restaurant,Korean Restaurant
+613,29,4338,4338,0.0,4338,4338,False,0,,,0,,,11,10,Home (private),Home (private)
+614,29,4342,3382,5.0,4342,3382,False,0,,,0,,,3,4,Office,Mexican Restaurant
+615,29,1170,1976,3.0,1170,1976,False,0,,,0,,,17,13,Bar,Movie Theater
+616,29,1371,689,3.0,1371,689,False,0,,,0,,,42,43,Bar,Stadium
+617,29,1269,1951,3.0,1269,1951,False,0,,,0,,,19,19,Bar,Dessert Shop
+618,29,4348,4348,0.0,4348,4348,False,0,,,0,,,22,19,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+619,29,45,45,0.0,45,45,False,0,,,0,,,237,249,Airport,Airport
+620,29,2546,3577,2.0,2546,3577,False,0,,,0,,,12,14,Electronics Store,Bookstore
+621,29,4305,558,3.0,4305,558,False,0,,,0,,,19,18,General Entertainment,American Restaurant
+622,29,479,68,2.0,479,68,False,0,,,0,,,65,64,Bar,Movie Theater
+623,29,279,4352,1.0,279,4352,True,1,1316.0,2.3429710867397806,25,19.0,76.0,13,13,Subway,Home (private)
+624,29,4358,3550,4.0,4358,3550,False,0,,,0,,,9,9,Gym / Fitness Center,Music Venue
+625,29,917,1601,1.0,917,1601,True,1,1316.0,2.3429710867397806,71,54.0,76.05633802816901,20,19,Music Venue,Hotel
+626,29,720,887,2.0,720,887,False,0,,,0,,,24,29,Food & Drink Shop,Gym / Fitness Center
+627,29,2478,1230,4.0,2478,1230,False,0,,,0,,,19,14,General Travel,Mall
+628,29,27,4362,2.0,27,4362,False,0,,,0,,,8,8,Train Station,Office
+629,29,1950,3236,2.0,1950,3236,False,0,,,0,,,9,9,Food,Bar
+630,29,958,78,3.0,958,78,False,0,,,0,,,19,20,BBQ Joint,BBQ Joint
+631,29,4365,4365,0.0,4365,4365,False,0,,,0,,,16,14,Office,Office
+632,29,1036,3731,2.0,1036,3731,False,0,,,0,,,8,16,Neighborhood,Office
+633,29,2002,2000,3.0,2002,2000,False,0,,,0,,,6,6,Bar,Mexican Restaurant
+634,29,643,771,3.0,643,771,False,0,,,0,,,8,8,Bar,Hotel
+635,29,424,4373,1.0,424,4373,True,1,1316.0,2.3429710867397806,24,10.0,41.66666666666667,10,14,University,College Academic Building
+636,29,971,339,3.0,971,339,False,0,,,0,,,15,15,Bar,Bar
+637,29,435,4382,3.0,435,4382,False,0,,,0,,,6,5,Electronics Store,Gym / Fitness Center
+638,29,4386,4385,2.0,4386,4385,False,0,,,0,,,1,7,Home (private),General College & University
+639,29,4390,1484,2.0,4390,1484,False,0,,,0,,,14,9,Department Store,Food & Drink Shop
+640,29,4405,4405,0.0,4405,4405,False,0,,,0,,,4,4,Brewery,Brewery
+641,29,4410,1228,2.0,4410,1228,False,0,,,0,,,27,31,Mexican Restaurant,Stadium
+642,29,172,2032,1.0,172,2032,True,4,64.0,0.11394388263780088,181,4.0,2.209944751381215,30,34,Park,Electronics Store
+643,29,3036,4414,4.0,3036,4414,False,0,,,0,,,1,1,Bar,Gym / Fitness Center
+644,29,2568,4417,3.0,2568,4417,False,0,,,0,,,6,4,University,Bar
+645,29,444,478,2.0,444,478,False,0,,,0,,,55,65,Department Store,Plaza
+646,29,1189,4418,1.0,1189,4418,True,1,1316.0,2.3429710867397806,13,8.0,61.53846153846154,7,6,Coffee Shop,College Academic Building
+647,29,17,4629,2.0,17,4629,False,0,,,0,,,4,5,Department Store,Bar
+648,29,1331,897,4.0,1331,897,False,0,,,0,,,5,4,Bar,Bagel Shop
+649,29,726,4422,3.0,726,4422,False,0,,,0,,,13,8,Hotel,Home (private)
+650,29,4425,4426,1.0,4425,4426,True,1,1316.0,2.3429710867397806,2,1.0,50.0,4,5,Gym / Fitness Center,Gym / Fitness Center
+651,29,3936,462,3.0,3936,462,False,0,,,0,,,9,9,Airport,Other Great Outdoors
+652,29,3612,3612,0.0,3612,3612,False,0,,,0,,,10,7,Train Station,Train Station
+653,29,137,4433,2.0,137,4433,False,0,,,0,,,7,8,Train Station,Coffee Shop
+654,29,3029,4437,1.0,3029,4437,True,1,1316.0,2.3429710867397806,13,12.0,92.3076923076923,6,7,Bus Station,Donut Shop
+655,29,4443,27,3.0,4443,27,False,0,,,0,,,289,265,Office,Train Station
+656,29,4330,4330,0.0,4330,4330,False,0,,,0,,,8,9,Synagogue,Synagogue
+657,29,4447,2539,3.0,4447,2539,False,0,,,0,,,7,7,Gym / Fitness Center,Bar
+658,29,1390,2403,3.0,1390,2403,False,0,,,0,,,20,20,Coffee Shop,Food Truck
+659,29,4458,4458,0.0,4458,4458,False,0,,,0,,,8,14,Gym / Fitness Center,Gym / Fitness Center
+660,29,802,4463,3.0,802,4463,False,0,,,0,,,2,1,Coffee Shop,Gym / Fitness Center
+661,29,4464,4464,0.0,4464,4464,False,0,,,0,,,9,9,Gym / Fitness Center,Gym / Fitness Center
+662,29,1069,1069,0.0,1069,1069,False,0,,,0,,,27,30,Hotel,Hotel
+663,29,556,1184,3.0,556,1184,False,0,,,0,,,8,8,Movie Theater,BBQ Joint
+664,29,137,137,0.0,137,137,False,0,,,0,,,423,412,Train Station,Train Station
+665,29,2509,2830,4.0,2509,2830,False,0,,,0,,,8,6,Burger Joint,Coffee Shop
+666,29,1509,4472,1.0,1509,4472,True,1,1316.0,2.3429710867397806,10,3.0,30.0,11,19,City,Home (private)
+667,29,4104,4478,1.0,4104,4478,True,1,1316.0,2.3429710867397806,3,2.0,66.66666666666666,8,8,Electronics Store,Other Great Outdoors
+668,28,4481,1679,3.0,4481,1679,False,0,,,0,,,22,27,Office,College Academic Building
+669,29,3003,244,2.0,3003,244,False,0,,,0,,,230,242,Fried Chicken Joint,Airport
+670,29,1669,1432,3.0,1669,1432,False,0,,,0,,,19,12,Bar,Donut Shop
+671,29,4483,4431,1.0,4483,4431,True,1,1316.0,2.3429710867397806,4,1.0,25.0,9,7,Snack Place,Bus Station
+672,29,30,4486,2.0,30,4486,False,0,,,0,,,11,9,Plaza,General College & University
+673,29,4489,148,2.0,4489,148,False,0,,,0,,,40,41,Home (private),Bookstore
+674,29,4497,4498,1.0,4497,4498,True,1,1316.0,2.3429710867397806,4,2.0,50.0,5,8,Bar,Residential Building (Apartment / Condo)
+675,20,17,18,2.0,17,18,False,0,,,0,,,10,9,Department Store,Department Store
+676,29,2558,2413,3.0,2558,2413,False,0,,,0,,,17,16,Diner,Burger Joint
+677,29,770,4504,3.0,770,4504,False,0,,,0,,,3,7,Soup Place,Café
+678,29,122,626,2.0,122,626,False,0,,,0,,,12,9,Mall,Diner
+679,29,4508,989,1.0,4508,989,True,1,1316.0,2.3429710867397806,4,3.0,75.0,9,8,Animal Shelter,University
+680,29,4513,4513,0.0,4513,4513,False,0,,,0,,,1,3,Home (private),Home (private)
+681,29,1930,1153,1.0,1930,1153,True,1,1316.0,2.3429710867397806,30,24.0,80.0,9,12,Gym / Fitness Center,Bar
+682,29,4518,4518,0.0,4518,4518,False,0,,,0,,,9,5,Home (private),Home (private)
+683,29,4519,4519,0.0,4519,4519,False,0,,,0,,,7,10,Office,Office
+684,29,123,4527,2.0,123,4527,False,0,,,0,,,8,9,Subway,Home (private)
+685,29,4531,4536,2.0,4531,4536,False,0,,,0,,,2,1,Fast Food Restaurant,Home (private)
+686,29,2844,2924,3.0,2844,2924,False,0,,,0,,,13,14,Japanese Restaurant,Coffee Shop
+687,29,4538,406,2.0,4538,406,False,0,,,0,,,13,15,Other Great Outdoors,Movie Theater
+688,29,1401,1484,3.0,1401,1484,False,0,,,0,,,14,9,Casino,Food & Drink Shop
+689,29,4542,1868,1.0,4542,1868,True,1,1316.0,2.3429710867397806,9,2.0,22.22222222222222,13,14,Bar,Bar
+690,29,2716,2716,0.0,2716,2716,False,0,,,0,,,28,30,Gym / Fitness Center,Gym / Fitness Center
+691,28,4544,4546,2.0,4544,4546,False,0,,,0,,,4,6,Road,Park
+692,29,2931,2721,3.0,2931,2721,False,0,,,0,,,14,14,Neighborhood,Bar
+693,29,4549,739,1.0,4549,739,True,1,1316.0,2.3429710867397806,6,2.0,33.33333333333333,26,23,Residential Building (Apartment / Condo),Subway
+694,29,679,1880,2.0,679,1880,False,0,,,0,,,7,8,Movie Theater,Café
+695,29,1802,3500,2.0,1802,3500,False,0,,,0,,,5,6,University,Government Building
+696,29,75,4552,1.0,75,4552,True,1,1316.0,2.3429710867397806,188,161.0,85.63829787234043,8,8,Bus Station,Office
+697,29,1953,3119,2.0,1953,3119,False,0,,,0,,,37,32,Clothing Store,Train Station
+698,29,4572,4572,0.0,4572,4572,False,0,,,0,,,2,1,Elementary School,Elementary School
+699,29,4575,4575,0.0,4575,4575,False,0,,,0,,,7,8,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+700,29,30,505,1.0,30,505,True,1,1316.0,2.3429710867397806,191,134.0,70.15706806282722,18,18,Plaza,Candy Store
+701,29,275,1943,3.0,275,1943,False,0,,,0,,,2,2,Food & Drink Shop,Gym / Fitness Center
+702,29,829,45,2.0,829,45,False,0,,,0,,,237,249,Bar,Airport
+703,28,4583,4586,1.0,4583,4586,True,1,1316.0,2.3429710867397806,7,6.0,85.71428571428571,2,2,Breakfast Spot,Factory
+704,29,4587,374,1.0,4587,374,True,1,1316.0,2.3429710867397806,4,1.0,25.0,73,70,Factory,Bridge
+705,29,616,3021,2.0,616,3021,False,0,,,0,,,6,4,Bar,Bar
+706,29,3739,1088,2.0,3739,1088,False,0,,,0,,,16,14,Train Station,Subway
+707,29,4590,4590,0.0,4590,4590,False,0,,,0,,,5,4,Coffee Shop,Coffee Shop
+708,29,3482,3482,0.0,3482,3482,False,0,,,0,,,17,14,Office,Office
+709,29,4595,349,3.0,4595,349,False,0,,,0,,,17,14,Medical School,Medical Center
+710,29,66,303,2.0,66,303,False,0,,,0,,,30,30,Hot Dog Joint,Furniture / Home Store
+711,29,2246,401,3.0,2246,401,False,0,,,0,,,9,8,Parking,American Restaurant
+712,29,1347,4600,1.0,1347,4600,True,1,1316.0,2.3429710867397806,21,15.0,71.42857142857143,12,11,Bar,Home (private)
+713,29,1384,480,1.0,1384,480,True,1,1316.0,2.3429710867397806,71,50.0,70.4225352112676,29,28,Gym / Fitness Center,Bar
+714,29,4604,2291,4.0,4604,2291,False,0,,,0,,,3,4,Bagel Shop,Gym / Fitness Center
+715,29,4486,4486,0.0,4486,4486,False,0,,,0,,,11,9,General College & University,General College & University
+716,29,3103,4606,1.0,3103,4606,True,1,1316.0,2.3429710867397806,10,6.0,60.0,18,17,Subway,Home (private)
+717,29,4609,4609,0.0,4609,4609,False,0,,,0,,,11,9,Performing Arts Venue,Performing Arts Venue
+718,29,4610,4610,0.0,4610,4610,False,0,,,0,,,4,3,Home (private),Home (private)
+719,29,244,244,0.0,244,244,False,0,,,0,,,230,242,Airport,Airport
+720,29,4612,1507,4.0,4612,1507,False,0,,,0,,,6,5,College Academic Building,American Restaurant
+721,29,4616,4616,0.0,4616,4616,False,0,,,0,,,4,3,University,University
+722,29,4620,4617,1.0,4620,4617,True,1,1316.0,2.3429710867397806,4,1.0,25.0,3,4,Residential Building (Apartment / Condo),Government Building
+723,28,4622,4624,1.0,4622,4624,True,1,1316.0,2.3429710867397806,5,3.0,60.0,4,6,Other Great Outdoors,Bar
+724,29,4627,4625,1.0,4627,4625,True,1,1316.0,2.3429710867397806,7,2.0,28.57142857142857,10,8,Building,Home (private)
+725,29,4629,4630,2.0,4629,4630,False,0,,,0,,,5,5,Bar,Bar
+726,29,1734,45,2.0,1734,45,False,0,,,0,,,237,249,Bakery,Airport
+727,29,1600,249,2.0,1600,249,False,0,,,0,,,98,103,Theater,Movie Theater
+728,29,244,2732,2.0,244,2732,False,0,,,0,,,12,13,Airport,Subway
+729,29,1753,4095,2.0,1753,4095,False,0,,,0,,,7,7,Diner,Bar
+730,29,880,688,2.0,880,688,False,0,,,0,,,17,16,Ferry,Ferry
+731,29,960,2281,3.0,960,2281,False,0,,,0,,,13,13,Bar,Bar
+732,29,690,957,2.0,690,957,False,0,,,0,,,17,24,Bar,University
+733,29,980,475,3.0,980,475,False,0,,,0,,,6,6,Mexican Restaurant,Gym / Fitness Center
+734,29,4640,2804,1.0,4640,2804,True,1,1316.0,2.3429710867397806,5,4.0,80.0,11,9,Residential Building (Apartment / Condo),Food & Drink Shop
+735,29,1724,821,2.0,1724,821,False,0,,,0,,,76,75,Coffee Shop,Neighborhood
+736,29,2607,45,3.0,2607,45,False,0,,,0,,,237,249,College Academic Building,Airport
+737,29,2333,2333,0.0,2333,2333,False,0,,,0,,,8,7,Café,Café
+738,29,556,89,3.0,556,89,False,0,,,0,,,13,15,Movie Theater,Southern / Soul Food Restaurant
+739,29,4647,130,3.0,4647,130,False,0,,,0,,,15,13,Bus Station,Subway
+740,29,2093,4649,3.0,2093,4649,False,0,,,0,,,14,15,Movie Theater,Office
+741,29,145,1733,1.0,145,1733,True,1,1316.0,2.3429710867397806,31,27.0,87.09677419354838,6,9,Subway,College Academic Building
+742,29,2252,4653,1.0,2252,4653,True,1,1316.0,2.3429710867397806,16,8.0,50.0,20,17,Donut Shop,Home (private)
+743,29,4657,4657,0.0,4657,4657,False,0,,,0,,,7,7,Home (private),Home (private)
+744,29,4658,4658,0.0,4658,4658,False,0,,,0,,,13,14,Café,Café
+745,29,4662,4663,1.0,4662,4663,True,1,1316.0,2.3429710867397806,3,1.0,33.33333333333333,4,13,Home (private),Home (private)
+746,29,4554,1111,3.0,4554,1111,False,0,,,0,,,19,20,School,Church
+747,29,4674,1634,3.0,4674,1634,False,0,,,0,,,8,9,Office,Bar
+748,29,581,3507,3.0,581,3507,False,0,,,0,,,4,5,Food & Drink Shop,Office
+749,29,56,656,2.0,56,656,False,0,,,0,,,9,9,Electronics Store,Coffee Shop
+750,29,835,2724,3.0,835,2724,False,0,,,0,,,17,18,Music Venue,Food & Drink Shop
+751,29,4428,4680,2.0,4428,4680,False,0,,,0,,,2,1,Bus Station,Home (private)
+752,29,502,2105,3.0,502,2105,False,0,,,0,,,8,9,Gym / Fitness Center,American Restaurant
+753,29,4682,2503,4.0,4682,2503,False,0,,,0,,,11,11,Other Great Outdoors,Bar
+754,29,4689,4689,0.0,4689,4689,False,0,,,0,,,8,7,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+755,29,4693,4691,1.0,4693,4691,True,1,1316.0,2.3429710867397806,14,1.0,7.142857142857142,3,4,General Entertainment,Law School
+756,29,4695,784,4.0,4695,784,False,0,,,0,,,19,18,Government Building,Music Venue
+757,29,2874,303,3.0,2874,303,False,0,,,0,,,30,30,Bar,Furniture / Home Store
+758,29,621,180,3.0,621,180,False,0,,,0,,,14,15,Hotel,Airport
+759,29,3476,3478,1.0,3476,3478,True,2,277.0,0.4931633670417319,8,1.0,12.5,11,18,Home (private),Residential Building (Apartment / Condo)
+760,29,4699,4698,1.0,4699,4698,True,1,1316.0,2.3429710867397806,5,2.0,40.0,4,4,College Academic Building,College Academic Building
+761,29,4096,4096,0.0,4096,4096,False,0,,,0,,,8,7,Bar,Bar
+762,29,139,1491,4.0,139,1491,False,0,,,0,,,5,6,Train Station,Train Station
+763,29,1736,1736,0.0,1736,1736,False,0,,,0,,,9,10,Clothing Store,Clothing Store
+764,29,244,45,1.0,244,45,True,12,2.0,0.0035607463324312774,242,1.0,0.4132231404958678,237,249,Airport,Airport
+765,29,2683,248,2.0,2683,248,False,0,,,0,,,122,120,Gym / Fitness Center,Park
+766,29,4705,4704,1.0,4705,4704,True,1,1316.0,2.3429710867397806,18,2.0,11.11111111111111,16,17,Office,Home (private)
+767,29,4709,3208,1.0,4709,3208,True,1,1316.0,2.3429710867397806,5,1.0,20.0,8,7,Coffee Shop,Home (private)
+768,29,4711,4711,0.0,4711,4711,False,0,,,0,,,4,6,Medical Center,Medical Center
+769,29,4716,4716,0.0,4716,4716,False,0,,,0,,,5,5,Home (private),Home (private)
+770,29,4719,4719,0.0,4719,4719,False,0,,,0,,,5,6,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+771,29,1437,4722,1.0,1437,4722,True,1,1316.0,2.3429710867397806,11,8.0,72.72727272727273,4,3,Gym / Fitness Center,Gym / Fitness Center
+772,29,3549,2702,1.0,3549,2702,True,1,1316.0,2.3429710867397806,43,25.0,58.139534883720934,12,15,Gym / Fitness Center,Gym / Fitness Center
+773,29,4372,30,2.0,4372,30,False,0,,,0,,,190,191,Bar,Plaza
+774,29,1144,1439,3.0,1144,1439,False,0,,,0,,,22,28,Train Station,Mexican Restaurant
+775,29,3549,4725,1.0,3549,4725,True,1,1316.0,2.3429710867397806,43,29.0,67.44186046511628,6,7,Gym / Fitness Center,Office
+776,29,994,4726,1.0,994,4726,True,1,1316.0,2.3429710867397806,60,44.0,73.33333333333333,10,7,Train Station,Building
+777,29,320,4730,4.0,320,4730,False,0,,,0,,,3,3,Convention Center,Home (private)
+778,29,1111,2890,3.0,1111,2890,False,0,,,0,,,7,8,Church,Sporting Goods Shop
+779,29,1684,1684,0.0,1684,1684,False,0,,,0,,,27,25,Office,Office
+780,29,2422,2422,0.0,2422,2422,False,0,,,0,,,32,32,Hotel,Hotel
+781,29,1524,3306,4.0,1524,3306,False,0,,,0,,,15,15,Food & Drink Shop,Gym / Fitness Center
+782,29,2097,2097,0.0,2097,2097,False,0,,,0,,,10,9,Hotel,Hotel
+783,29,77,77,0.0,77,77,False,0,,,0,,,18,19,Gym / Fitness Center,Gym / Fitness Center
+784,29,3611,2747,2.0,3611,2747,False,0,,,0,,,12,14,College Academic Building,University
+785,29,4736,180,3.0,4736,180,False,0,,,0,,,14,15,Subway,Airport
+786,29,1682,3227,3.0,1682,3227,False,0,,,0,,,4,5,Thai Restaurant,Coffee Shop
+787,29,2852,2852,0.0,2852,2852,False,0,,,0,,,8,10,University,University
+788,29,1102,1102,0.0,1102,1102,False,0,,,0,,,31,32,University,University
+789,29,4741,4741,0.0,4741,4741,False,0,,,0,,,5,5,Elementary School,Elementary School
+790,29,4743,349,3.0,4743,349,False,0,,,0,,,17,14,Church,Medical Center
+791,29,1412,2032,1.0,1412,2032,True,1,1316.0,2.3429710867397806,33,20.0,60.60606060606061,30,34,Bookstore,Electronics Store
+792,29,45,45,0.0,45,45,False,0,,,0,,,237,249,Airport,Airport
+793,29,4747,4747,0.0,4747,4747,False,0,,,0,,,4,3,Residential Building (Apartment / Condo),Residential Building (Apartment / Condo)
+794,29,1072,4749,1.0,1072,4749,True,1,1316.0,2.3429710867397806,27,20.0,74.07407407407408,9,8,Neighborhood,Burger Joint
+795,29,3648,4760,1.0,3648,4760,True,1,1316.0,2.3429710867397806,12,10.0,83.33333333333334,10,8,Neighborhood,Miscellaneous Shop
+796,29,3831,1951,3.0,3831,1951,False,0,,,0,,,19,19,Sushi Restaurant,Dessert Shop
+797,29,4764,4764,0.0,4764,4764,False,0,,,0,,,2,2,Trade School,Trade School
+798,29,1288,2738,3.0,1288,2738,False,0,,,0,,,6,7,Gym / Fitness Center,Bar
+799,29,4768,4319,2.0,4768,4319,False,0,,,0,,,15,13,Home (private),Food & Drink Shop
+800,29,4769,4770,1.0,4769,4770,True,1,1316.0,2.3429710867397806,5,2.0,40.0,5,4,Home (private),Home (private)
+801,29,785,1769,3.0,785,1769,False,0,,,0,,,7,7,Bar,Bar
+802,29,4772,2158,1.0,4772,2158,True,1,1316.0,2.3429710867397806,18,6.0,33.33333333333333,7,7,School,Ferry
+803,29,2623,3326,4.0,2623,3326,False,0,,,0,,,7,7,Neighborhood,General Travel
+804,29,1476,4782,4.0,1476,4782,False,0,,,0,,,11,12,Hot Dog Joint,Bar
+805,29,4789,4788,1.0,4789,4788,True,1,1316.0,2.3429710867397806,3,2.0,66.66666666666666,6,5,Home (private),Church
+806,29,4790,592,3.0,4790,592,False,0,,,0,,,3,3,Office,Event Space
+807,29,2040,2160,1.0,2040,2160,True,1,1316.0,2.3429710867397806,21,12.0,57.14285714285714,15,13,Office,Coffee Shop
+808,29,1912,4797,2.0,1912,4797,False,0,,,0,,,4,4,Gym / Fitness Center,Coffee Shop
+809,29,735,2452,3.0,735,2452,False,0,,,0,,,8,10,Music Venue,Bar
+810,29,2601,2756,4.0,2601,2756,False,0,,,0,,,8,8,Music Venue,Italian Restaurant
+811,29,999,4800,1.0,999,4800,True,1,1316.0,2.3429710867397806,13,9.0,69.23076923076923,3,6,City,College Academic Building
+812,29,1875,1044,3.0,1875,1044,False,0,,,0,,,38,29,Train Station,Gym / Fitness Center
+813,29,4224,4803,1.0,4224,4803,True,1,1316.0,2.3429710867397806,11,3.0,27.27272727272727,13,4,Government Building,Home (private)
+814,29,492,3242,2.0,492,3242,False,0,,,0,,,9,8,Road,Bridge
+815,29,244,244,0.0,244,244,False,0,,,0,,,230,242,Airport,Airport
+816,29,3721,2413,4.0,3721,2413,False,0,,,0,,,17,16,Other Great Outdoors,Burger Joint
+817,29,4812,2802,1.0,4812,2802,True,1,1316.0,2.3429710867397806,4,1.0,25.0,13,12,Coffee Shop,Other Great Outdoors
+818,29,4815,4815,0.0,4815,4815,False,0,,,0,,,1,1,Medical Center,Medical Center
+819,29,1994,2062,3.0,1994,2062,False,0,,,0,,,15,14,Bar,Bar
+820,29,358,2615,1.0,358,2615,True,1,1316.0,2.3429710867397806,93,79.0,84.94623655913979,23,23,Bridge,Gym / Fitness Center
+821,29,2037,3257,2.0,2037,3257,False,0,,,0,,,21,20,Food & Drink Shop,Building
+822,29,3692,4628,4.0,3692,4628,False,0,,,0,,,8,6,Subway,Neighborhood
+823,29,4142,4828,1.0,4142,4828,True,1,1316.0,2.3429710867397806,19,14.0,73.68421052631578,10,10,Road,Gym / Fitness Center
+824,29,3141,1851,3.0,3141,1851,False,0,,,0,,,22,23,Gym / Fitness Center,Burger Joint
+825,29,1602,252,2.0,1602,252,False,0,,,0,,,19,18,Food & Drink Shop,Performing Arts Venue
+826,29,1578,638,3.0,1578,638,False,0,,,0,,,51,52,Camera Store,Food & Drink Shop
+827,29,560,884,3.0,560,884,False,0,,,0,,,11,11,Medical Center,Japanese Restaurant
+828,29,4831,2725,1.0,4831,2725,True,1,1316.0,2.3429710867397806,4,4.0,100.0,5,5,Home (private),Food & Drink Shop
+829,29,126,3927,1.0,126,3927,True,1,1316.0,2.3429710867397806,10,9.0,90.0,18,15,Subway,Office
+830,29,4834,4835,1.0,4834,4835,True,1,1316.0,2.3429710867397806,6,3.0,50.0,5,5,Gas Station / Garage,Gym / Fitness Center
+831,29,219,2991,3.0,219,2991,False,0,,,0,,,14,13,Burger Joint,Beer Garden
+832,29,4838,3176,1.0,4838,3176,True,1,1316.0,2.3429710867397806,5,2.0,40.0,9,10,Coffee Shop,Subway
+833,29,762,4842,1.0,762,4842,True,1,1316.0,2.3429710867397806,9,8.0,88.88888888888889,7,3,Hardware Store,Home (private)
+834,29,1870,4825,1.0,1870,4825,True,1,1316.0,2.3429710867397806,5,3.0,60.0,3,5,Airport,Airport
+835,29,661,883,3.0,661,883,False,0,,,0,,,15,14,Train Station,Ramen /  Noodle House
+836,29,2615,2461,1.0,2615,2461,True,1,1316.0,2.3429710867397806,23,20.0,86.95652173913044,45,44,Gym / Fitness Center,Gym / Fitness Center
+837,29,2627,2440,2.0,2627,2440,False,0,,,0,,,10,9,University,Mexican Restaurant
+838,29,4853,4854,1.0,4853,4854,True,1,1316.0,2.3429710867397806,3,1.0,33.33333333333333,4,5,Café,Medical Center
+839,29,122,4856,1.0,122,4856,True,1,1316.0,2.3429710867397806,53,39.0,73.58490566037736,6,3,Mall,Home (private)
+840,29,131,131,0.0,131,131,False,0,,,0,,,65,54,Bridge,Bridge
+841,29,754,137,2.0,754,137,False,0,,,0,,,423,412,Bridge,Train Station
+842,29,402,4865,2.0,402,4865,False,0,,,0,,,3,4,Department Store,Home (private)
+843,29,756,137,1.0,756,137,True,3,104.0,0.18515880928642645,22,1.0,4.545454545454546,423,412,Subway,Train Station
+844,29,4867,4867,0.0,4867,4867,False,0,,,0,,,6,9,Gym / Fitness Center,Gym / Fitness Center
+845,29,728,1675,3.0,728,1675,False,0,,,0,,,10,11,Clothing Store,Bar
+846,29,637,42,3.0,637,42,False,0,,,0,,,7,7,Concert Hall,Bar
+847,28,964,4876,1.0,964,4876,True,1,1316.0,2.3429710867397806,14,12.0,85.71428571428571,9,14,Subway,Residential Building (Apartment / Condo)
+848,29,960,4878,3.0,960,4878,False,0,,,0,,,11,11,Bar,Bar
+849,29,4879,4879,0.0,4879,4879,False,0,,,0,,,3,5,Building,Building
+850,29,4882,4881,1.0,4882,4881,True,1,1316.0,2.3429710867397806,5,4.0,80.0,6,7,Office,Café
+851,29,4883,543,2.0,4883,543,False,0,,,0,,,11,10,Residential Building (Apartment / Condo),Fast Food Restaurant
+852,29,1386,244,2.0,1386,244,False,0,,,0,,,230,242,Bar,Airport
+853,29,4351,500,1.0,4351,500,True,1,1316.0,2.3429710867397806,12,5.0,41.66666666666667,10,10,Bar,Sandwich Place
+854,29,4891,4891,0.0,4891,4891,False,0,,,0,,,6,6,Home (private),Home (private)
+855,29,4894,4892,2.0,4894,4892,False,0,,,0,,,6,4,General College & University,Synagogue
+856,29,2582,172,3.0,2582,172,False,0,,,0,,,197,181,Dessert Shop,Park
+857,29,502,2201,4.0,502,2201,False,0,,,0,,,6,7,Gym / Fitness Center,Coffee Shop
+858,29,249,1846,2.0,249,1846,False,0,,,0,,,14,14,Movie Theater,Movie Theater
+859,29,1512,320,2.0,1512,320,False,0,,,0,,,47,47,Mall,Convention Center
+860,28,4899,3931,1.0,4899,3931,True,1,1316.0,2.3429710867397806,27,17.0,62.96296296296296,18,16,Office,Bar
+861,29,2407,1210,3.0,2407,1210,False,0,,,0,,,16,16,Burger Joint,Department Store
+862,29,3984,4906,2.0,3984,4906,False,0,,,0,,,7,8,Department Store,Home (private)
+863,29,4907,1347,4.0,4907,1347,False,0,,,0,,,22,21,Residential Building (Apartment / Condo),Bar
+864,29,2484,4909,1.0,2484,4909,True,1,1316.0,2.3429710867397806,13,7.0,53.84615384615385,4,6,Bar,Home (private)
+865,29,733,2909,3.0,733,2909,False,0,,,0,,,14,13,Coffee Shop,Cuban Restaurant
+866,29,1414,546,3.0,1414,546,False,0,,,0,,,29,38,University,Food & Drink Shop
+867,29,2558,2829,1.0,2558,2829,True,1,1316.0,2.3429710867397806,18,9.0,50.0,15,14,Diner,Gym / Fitness Center
+868,29,4690,4690,0.0,4690,4690,False,0,,,0,,,5,6,Building,Building
+869,29,705,2894,1.0,705,2894,True,1,1316.0,2.3429710867397806,7,3.0,42.857142857142854,6,6,Bar,Mexican Restaurant
+870,29,399,1507,2.0,399,1507,False,0,,,0,,,6,5,Mall,American Restaurant
+871,29,4922,30,4.0,4922,30,False,0,,,0,,,190,191,Gym / Fitness Center,Plaza
+872,29,512,4925,3.0,512,4925,False,0,,,0,,,6,6,Bar,Salon / Barbershop
+873,29,4931,4931,0.0,4931,4931,False,0,,,0,,,4,4,Hotel,Hotel
+874,29,4934,4935,1.0,4934,4935,True,1,1316.0,2.3429710867397806,5,3.0,60.0,3,5,Building,Road
+875,29,1079,3110,2.0,1079,3110,False,0,,,0,,,11,11,Library,Bookstore
+876,29,3306,4936,1.0,3306,4936,True,1,1316.0,2.3429710867397806,15,15.0,100.0,15,3,Gym / Fitness Center,Office
+877,29,81,4938,2.0,81,4938,False,0,,,0,,,5,8,Gym / Fitness Center,High School
+878,29,4940,4940,0.0,4940,4940,False,0,,,0,,,7,5,Department Store,Department Store
+879,29,3949,2645,3.0,3949,2645,False,0,,,0,,,4,4,Sandwich Place,Subway
+880,29,2228,4944,1.0,2228,4944,True,1,1316.0,2.3429710867397806,33,32.0,96.96969696969697,3,10,Coffee Shop,Arts & Entertainment
+881,29,544,1077,2.0,544,1077,False,0,,,0,,,8,8,Coffee Shop,Hotel
+882,29,4946,1424,1.0,4946,1424,True,1,1316.0,2.3429710867397806,5,2.0,40.0,6,5,Office,Fast Food Restaurant
+883,29,297,1981,2.0,297,1981,False,0,,,0,,,13,14,Park,Performing Arts Venue
+884,28,79,3524,1.0,79,3524,True,1,1316.0,2.3429710867397806,23,23.0,100.0,11,10,Gym / Fitness Center,Bar
+885,29,4948,4949,1.0,4948,4949,True,1,1316.0,2.3429710867397806,6,1.0,16.666666666666664,2,1,Home (private),Building
+886,29,6,6,0.0,6,6,False,0,,,0,,,51,50,Ferry,Ferry
+887,29,1602,178,3.0,1602,178,False,0,,,0,,,34,35,Food & Drink Shop,Gym / Fitness Center
+888,27,4951,4958,1.0,4951,4958,True,1,1316.0,2.3429710867397806,16,9.0,56.25,9,18,Campground,General Entertainment
+889,29,4963,3977,1.0,4963,3977,True,1,1316.0,2.3429710867397806,11,4.0,36.36363636363637,23,21,Bar,Government Building
+890,29,4966,4964,1.0,4966,4964,True,1,1316.0,2.3429710867397806,5,3.0,60.0,24,17,Home (private),Home (private)
+891,28,824,1111,3.0,824,1111,False,0,,,0,,,19,20,Food Truck,Church
+892,29,873,2020,3.0,873,2020,False,0,,,0,,,20,21,Bar,Bar
+893,29,4387,3771,1.0,4387,3771,True,1,1316.0,2.3429710867397806,4,2.0,50.0,7,4,Beach,Beach
+894,29,1769,1007,3.0,1769,1007,False,0,,,0,,,29,28,Bar,Diner
+895,29,804,1388,4.0,804,1388,False,0,,,0,,,11,11,Bar,Bar
+896,29,862,691,4.0,862,691,False,0,,,0,,,5,2,Event Space,Coffee Shop
+897,29,174,2632,4.0,174,2632,False,0,,,0,,,4,4,Bagel Shop,Bagel Shop
+898,29,1385,1385,0.0,1385,1385,False,0,,,0,,,27,31,Gym / Fitness Center,Gym / Fitness Center
+899,29,3263,45,3.0,3263,45,False,0,,,0,,,237,249,Athletic & Sport,Airport
+900,29,3009,4973,2.0,3009,4973,False,0,,,0,,,6,3,Gym / Fitness Center,Sandwich Place
+901,29,4977,4976,1.0,4977,4976,True,1,1316.0,2.3429710867397806,9,5.0,55.55555555555556,14,14,Park,Residential Building (Apartment / Condo)
+902,29,2569,1607,1.0,2569,1607,True,1,1316.0,2.3429710867397806,35,3.0,8.571428571428571,12,19,Office,Gym / Fitness Center
+903,29,4098,4982,1.0,4098,4982,True,1,1316.0,2.3429710867397806,10,7.0,70.0,5,6,Hotel,Airport
+904,29,806,4818,1.0,806,4818,True,1,1316.0,2.3429710867397806,57,49.0,85.96491228070175,7,7,Subway,Bookstore
+905,29,1389,283,2.0,1389,283,False,0,,,0,,,29,28,Coffee Shop,Coffee Shop
+906,29,689,4015,4.0,689,4015,False,0,,,0,,,13,14,Stadium,Office
+907,29,45,1965,3.0,45,1965,False,0,,,0,,,10,10,Airport,American Restaurant
+908,29,3752,3752,0.0,3752,3752,False,0,,,0,,,10,11,Building,Building
+909,29,1901,3453,4.0,1901,3453,False,0,,,0,,,9,7,Cupcake Shop,Bar
+910,29,2912,3411,2.0,2912,3411,False,0,,,0,,,8,9,Train Station,College Academic Building
+911,29,27,2365,1.0,27,2365,True,1,1316.0,2.3429710867397806,265,109.0,41.132075471698116,8,10,Train Station,Steakhouse
+912,29,4131,2129,4.0,4131,2129,False,0,,,0,,,16,18,Office,Bar
+913,29,1800,523,1.0,1800,523,True,1,1316.0,2.3429710867397806,7,6.0,85.71428571428571,154,164,Aquarium,Stadium
+914,28,1547,2041,3.0,1547,2041,False,0,,,0,,,7,6,Burger Joint,Dim Sum Restaurant
+915,29,4999,4999,0.0,4999,4999,False,0,,,0,,,8,7,Church,Church
+916,29,5001,5000,1.0,5001,5000,True,1,1316.0,2.3429710867397806,5,3.0,60.0,5,3,Home (private),Deli / Bodega
+917,29,5003,5002,1.0,5003,5002,True,1,1316.0,2.3429710867397806,3,2.0,66.66666666666666,6,7,Office,Home (private)
+918,29,137,523,1.0,137,523,True,2,277.0,0.4931633670417319,412,40.0,9.70873786407767,154,164,Train Station,Stadium
+919,29,5005,5004,1.0,5005,5004,True,1,1316.0,2.3429710867397806,5,1.0,20.0,9,9,Deli / Bodega,Residential Building (Apartment / Condo)
+920,29,1383,81,3.0,1383,81,False,0,,,0,,,21,27,Bar,Gym / Fitness Center
+921,29,4356,3593,3.0,4356,3593,False,0,,,0,,,14,13,Coffee Shop,Gym / Fitness Center
+922,29,4983,2415,2.0,4983,2415,False,0,,,0,,,11,11,Performing Arts Venue,Theater
+923,29,5012,5013,1.0,5012,5013,True,1,1316.0,2.3429710867397806,3,2.0,66.66666666666666,3,4,Home (private),Pizza Place
+924,29,354,354,0.0,354,354,False,0,,,0,,,10,8,Food & Drink Shop,Food & Drink Shop
+925,29,647,2194,3.0,647,2194,False,0,,,0,,,17,15,Clothing Store,Mall
+926,29,1695,850,3.0,1695,850,False,0,,,0,,,17,16,Music Venue,Bar
+927,28,609,609,0.0,609,609,False,0,,,0,,,22,23,Gym / Fitness Center,Gym / Fitness Center
+928,29,917,991,2.0,917,991,False,0,,,0,,,27,27,Music Venue,Arcade
+929,29,30,1073,1.0,30,1073,True,4,64.0,0.11394388263780088,191,4.0,2.094240837696335,17,19,Plaza,Toy / Game Store
+930,29,1898,3207,2.0,1898,3207,False,0,,,0,,,16,11,Subway,Subway
+931,29,244,45,1.0,244,45,True,12,2.0,0.0035607463324312774,242,1.0,0.4132231404958678,237,249,Airport,Airport
+932,29,1174,244,1.0,1174,244,True,1,1316.0,2.3429710867397806,6,2.0,33.33333333333333,230,242,Airport,Airport
+933,29,5025,2786,3.0,5025,2786,False,0,,,0,,,7,6,Sporting Goods Shop,Bar
+934,29,2901,1844,3.0,2901,1844,False,0,,,0,,,8,8,Park,Bowling Alley
+935,29,315,244,2.0,315,244,False,0,,,0,,,230,242,Fried Chicken Joint,Airport
+936,29,684,1898,3.0,684,1898,False,0,,,0,,,15,13,Office,Subway
+937,29,2623,1311,3.0,2623,1311,False,0,,,0,,,15,17,Neighborhood,Neighborhood
+938,29,1951,538,2.0,1951,538,False,0,,,0,,,93,87,Dessert Shop,Bridge
+939,29,2164,1925,3.0,2164,1925,False,0,,,0,,,12,12,Bagel Shop,Coffee Shop
+940,29,936,1666,3.0,936,1666,False,0,,,0,,,27,30,Art Museum,Gym / Fitness Center
+941,29,4890,5032,1.0,4890,5032,True,1,1316.0,2.3429710867397806,5,4.0,80.0,10,6,Bar,Bar
+942,29,39,2461,2.0,39,2461,False,0,,,0,,,45,44,Department Store,Gym / Fitness Center
+943,29,2697,2697,0.0,2697,2697,False,0,,,0,,,13,15,Coffee Shop,Coffee Shop
+944,29,5036,3061,4.0,5036,3061,False,0,,,0,,,2,4,Residential Building (Apartment / Condo),Medical Center
+945,29,5037,5037,0.0,5037,5037,False,0,,,0,,,11,12,Home (private),Home (private)
+946,29,90,1451,4.0,90,1451,False,0,,,0,,,12,12,Medical Center,Medical Center
+947,29,326,1206,2.0,326,1206,False,0,,,0,,,24,30,Airport,Airport
+948,29,114,1089,1.0,114,1089,True,1,1316.0,2.3429710867397806,132,35.0,26.515151515151516,21,17,Subway,Train Station
+949,29,592,40,3.0,592,40,False,0,,,0,,,9,8,Event Space,Coffee Shop
+950,29,2299,4071,3.0,2299,4071,False,0,,,0,,,22,24,Beer Garden,Gym / Fitness Center
+951,29,1403,3140,1.0,1403,3140,True,1,1316.0,2.3429710867397806,8,8.0,100.0,5,6,High School,Gym / Fitness Center
+952,29,2569,2569,0.0,2569,2569,False,0,,,0,,,39,35,Office,Office
+953,29,5044,815,2.0,5044,815,False,0,,,0,,,11,7,Office,Food & Drink Shop
+954,29,45,5046,3.0,45,5046,False,0,,,0,,,3,5,Airport,Office
+955,29,638,5047,2.0,638,5047,False,0,,,0,,,28,27,Food & Drink Shop,Library
+956,29,3594,5048,2.0,3594,5048,False,0,,,0,,,17,6,Donut Shop,Housing Development
+957,29,2115,194,4.0,2115,194,False,0,,,0,,,6,6,Coffee Shop,Restaurant
+958,29,245,2041,3.0,245,2041,False,0,,,0,,,7,6,Coffee Shop,Dim Sum Restaurant
+959,29,2787,5053,1.0,2787,5053,True,1,1316.0,2.3429710867397806,5,5.0,100.0,7,10,Bank,Home (private)
+960,29,2906,2924,1.0,2906,2924,True,2,277.0,0.4931633670417319,37,2.0,5.405405405405405,13,14,Office,Coffee Shop
+961,29,370,1310,2.0,370,1310,False,0,,,0,,,9,8,Coffee Shop,Theater
+962,29,5056,2751,1.0,5056,2751,True,1,1316.0,2.3429710867397806,14,5.0,35.714285714285715,25,20,Home (private),Department Store
+963,29,5060,244,3.0,5060,244,False,0,,,0,,,230,242,Gym / Fitness Center,Airport
+964,29,5062,5062,0.0,5062,5062,False,0,,,0,,,8,8,Home (private),Home (private)
+965,29,5065,5064,1.0,5065,5064,True,1,1316.0,2.3429710867397806,4,4.0,100.0,7,9,Latin American Restaurant,Office
+966,29,4155,638,2.0,4155,638,False,0,,,0,,,51,52,Gym / Fitness Center,Food & Drink Shop
+967,29,5067,5067,0.0,5067,5067,False,0,,,0,,,4,3,Office,Office
+968,29,902,902,0.0,902,902,False,0,,,0,,,15,14,Mexican Restaurant,Mexican Restaurant
+969,29,806,2581,2.0,806,2581,False,0,,,0,,,12,14,Subway,Food & Drink Shop
+970,29,4008,4008,0.0,4008,4008,False,0,,,0,,,8,8,Office,Office
+971,29,3308,5071,3.0,3308,5071,False,0,,,0,,,5,5,Gym / Fitness Center,Deli / Bodega
+972,29,1212,244,1.0,1212,244,True,9,12.0,0.021364477994587665,18,1.0,5.555555555555555,230,242,Airport,Airport
+973,29,244,45,1.0,244,45,True,12,2.0,0.0035607463324312774,242,1.0,0.4132231404958678,237,249,Airport,Airport
+974,29,1702,1702,0.0,1702,1702,False,0,,,0,,,22,17,Mobile Phone Shop,Mobile Phone Shop
+975,29,3945,3921,2.0,3945,3921,False,0,,,0,,,8,5,Neighborhood,Thai Restaurant
+976,29,94,890,3.0,94,890,False,0,,,0,,,8,8,Mall,Café
+977,28,56,744,1.0,56,744,True,1,1316.0,2.3429710867397806,87,87.0,100.0,19,19,Electronics Store,Neighborhood
+978,29,137,5075,1.0,137,5075,True,1,1316.0,2.3429710867397806,412,405.0,98.30097087378641,8,8,Train Station,Office
+979,29,348,520,2.0,348,520,False,0,,,0,,,7,6,American Restaurant,Burger Joint
+980,29,2461,2461,0.0,2461,2461,False,0,,,0,,,45,44,Gym / Fitness Center,Gym / Fitness Center
+981,29,2607,2129,3.0,2607,2129,False,0,,,0,,,16,18,College Academic Building,Bar
+982,29,5080,5081,1.0,5080,5081,True,1,1316.0,2.3429710867397806,4,4.0,100.0,1,2,School,Home (private)
+983,29,2446,244,3.0,2446,244,False,0,,,0,,,230,242,Sandwich Place,Airport
+984,29,2722,4152,3.0,2722,4152,False,0,,,0,,,8,7,Mexican Restaurant,Bar
+985,29,5086,5087,1.0,5086,5087,True,1,1316.0,2.3429710867397806,5,4.0,80.0,6,7,Clothing Store,Home (private)
+986,29,122,117,1.0,122,117,True,1,1316.0,2.3429710867397806,53,33.0,62.264150943396224,104,105,Mall,Train Station
+987,29,4496,2150,4.0,4496,2150,False,0,,,0,,,37,38,Other Great Outdoors,Office

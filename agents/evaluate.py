@@ -178,10 +178,6 @@ if __name__ == "__main__":
     import argparse
 
     parser = argparse.ArgumentParser(description='评测轨迹预测效果')
-    parser.add_argument('--num_users', type=int, default=998,
-                        help='限制评测的用户数量，默认全部')
-    parser.add_argument('--user_ids', type=str, default=None,
-                        help='指定评测的用户ID，逗号分隔，如: 0,1,2,3')
     parser.add_argument('--last_only', action='store_true',
                         help='只评测每条轨迹的最后一步预测（用于测试集）')
     parser.add_argument('--use_category_preference', action='store_true',
@@ -193,19 +189,17 @@ if __name__ == "__main__":
     graph_path = base_dir / "database" / "trajectory_graph.gpickle"
     inc_graph_path = base_dir / "database" / "incremental_graphs.gpickle"
 
+    # 选择目标用户（和run.py保持一致）
+    # target_users = list(range(10))
+    target_users = list(range(10, 20))
+
     print("加载轨迹数据...")
     trajectories = load_trajectories(str(data_path))
-    print(f"共 {len(trajectories)} 个用户")
 
-    # 限制评测用户数量
-    if args.user_ids:
-        target_ids = set(int(x) for x in args.user_ids.split(','))
-        trajectories = [t for t in trajectories if t['user_id'] in target_ids]
-        print(f"指定评测用户: {sorted(target_ids)}")
-    elif args.num_users:
-        trajectories = trajectories[:args.num_users]
-        print(f"限制评测前 {args.num_users} 个用户")
-
+    # 过滤目标用户
+    target_ids = set(target_users)
+    trajectories = [t for t in trajectories if t['user_id'] in target_ids]
+    print(f"评测用户: {target_users}")
     print(f"实际评测用户数: {len(trajectories)}")
 
     print("\n加载原始图...")

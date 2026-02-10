@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="c267c008-7997-4100-9ae9-6e04893e41bd" name="v100">
+        <fileTransfer accessType="SFTP" host="159.223.78.34" port="30022" sshConfigId="867d31a4-a6fa-458a-93d7-51d6abba6596" sshConfig="haitaoyuan@159.223.78.34:30022 key" keyPair="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+      <webServer id="a86063e4-e67e-4fdc-be2c-6af8f6a8247b" name="A5000">
+        <fileTransfer accessType="SFTP" host="159.223.78.34" port="63022" sshConfigId="62030b9f-33da-4fb1-8ad5-743e6ab4541b" sshConfig="haitaoyuan@159.223.78.34:63022 agent" authAgent="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

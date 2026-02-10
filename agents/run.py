@@ -46,10 +46,10 @@ class PredictionResult(TypedDict):
     """预测结果（包含真值用于反馈学习）"""
     user_id: int
     current_poi: int
-    predicted_poi: int
+    predicted_candidates: List[tuple]  # topk候选：[(poi_id, score), ...]
     ground_truth: int  # 真实的下一个POI
-    probability: float
-    is_correct: bool   # 预测是否正确
+    is_correct: bool   # ground_truth是否在topk中（命中）
+    hit_rank: int      # ground_truth在topk中的排名（1-based），未命中为-1
 
 
 class State(TypedDict):
@@ -72,12 +72,14 @@ class State(TypedDict):
     # 日志
     messages: List[str]
     # 早停相关
-    current_accuracy: float  # 当前轮准确率
+    current_accuracy: float  # 当前轮准确率（Recall@K）
     best_accuracy: float     # 历史最佳准确率
     no_improve_count: int    # 连续未提升轮数
     # 用户偏好分析配/置
     use_category_preference: bool  # 是否启用category偏好分析
     preference_update_interval: int  # 多少轮更新一次用户偏好（默认5）
+    # Top-K预测配置
+    top_k: int  # 预测top-k个候选POI
 
 
 # ============================================================
@@ -86,18 +88,20 @@ class State(TypedDict):
 
 def prediction_agent(state: State) -> State:
     """
-    Agent1: 预测Agent
-    对每个用户轨迹中的每个转移进行预测，并记录真值
+    Agent1: 预测Agent (Top-K版本)
+    对每个用户轨迹中的每个转移进行Top-K预测，并记录真值
+    评估指标：Recall@K（ground_truth是否在topk候选中）
     """
     round_num = state['current_round']
     messages = state['messages'].copy()
-    messages.append(f"\n[Round {round_num}] === Agent1 (Prediction) ===")
+    messages.append(f"\n[Round {round_num}] === Agent1 (Top-{state['top_k']} Prediction) ===")
 
     predictions: List[PredictionResult] = []
     incremental_graphs = state['incremental_graphs']
     user_trajectories = state['user_trajectories']
+    top_k = state['top_k']
 
-    total_correct = 0
+    total_hits = 0  # Recall@K命中数
     total_predictions = 0
 
     for user_id in tqdm(state['target_users'], desc=f"Round {round_num} 预测", leave=False):
@@ -111,40 +115,46 @@ def prediction_agent(state: State) -> State:
         # 获取该用户的增量图（如果不存在则使用空图）
         user_inc_graph = incremental_graphs.get(user_id, nx.DiGraph())
 
-        user_correct = 0
+        user_hits = 0
         # 对轨迹中的每个转移进行预测（current_poi -> ground_truth）
         for i in range(len(trajectory) - 1):
             current_poi = trajectory[i]
             ground_truth = trajectory[i + 1]  # 真实的下一个POI
 
-            predicted_poi, probability = predict_next_poi(
+            # Top-K预测
+            candidates = predict_next_poi_candidates(
                 state['original_graph'],
                 user_id,
                 current_poi,
                 user_inc_graph,
-                use_category_preference=state['use_category_preference']
+                use_category_preference=state['use_category_preference'],
+                top_k=top_k
             )
 
-            if predicted_poi != -1:
-                is_correct = (predicted_poi == ground_truth)
+            if len(candidates) > 0:
+                # 检查ground_truth是否在topk候选中
+                predicted_pois = [poi for poi, _ in candidates]
+                is_hit = ground_truth in predicted_pois
+                hit_rank = predicted_pois.index(ground_truth) + 1 if is_hit else -1
+
                 predictions.append(PredictionResult(
                     user_id=user_id,
                     current_poi=current_poi,
-                    predicted_poi=predicted_poi,
+                    predicted_candidates=candidates,
                     ground_truth=ground_truth,
-                    probability=probability,
-                    is_correct=is_correct
+                    is_correct=is_hit,
+                    hit_rank=hit_rank
                 ))
                 total_predictions += 1
-                if is_correct:
-                    user_correct += 1
-                    total_correct += 1
+                if is_hit:
+                    user_hits += 1
+                    total_hits += 1
 
-        acc = user_correct / (len(trajectory) - 1) * 100 if len(trajectory) > 1 else 0
-        messages.append(f"  User {user_id}: {len(trajectory)-1} 转移, 准确率 {acc:.1f}%")
+        recall = user_hits / (len(trajectory) - 1) * 100 if len(trajectory) > 1 else 0
+        messages.append(f"  User {user_id}: {len(trajectory)-1} 转移, Recall@{top_k} {recall:.1f}%")
 
-    current_accuracy = total_correct / total_predictions if total_predictions > 0 else 0
-    messages.append(f"  共 {total_predictions} 个预测, 正确 {total_correct}, 准确率 {current_accuracy*100:.2f}%")
+    current_accuracy = total_hits / total_predictions if total_predictions > 0 else 0
+    messages.append(f"  共 {total_predictions} 个预测, 命中 {total_hits}, Recall@{top_k} {current_accuracy*100:.2f}%")
 
     return {
         **state,
@@ -158,14 +168,18 @@ def prediction_agent(state: State) -> State:
 # Agent2: 增量图构建Agent
 # ============================================================
 
-def incremental_graph_agent(state: State) -> State:
+def evaluate_agent(state: State) -> State:
     """
-    Agent2: 增量图构建Agent
-    根据Agent1的预测结果，为每个用户更新其独立的增量图
+    Agent2: 增量图构建Agent (Top-K版本)
+    根据Agent1的Top-K预测结果，为每个用户更新其独立的增量图
 
-    反馈学习机制：
-    - 预测正确：强化预测边的权重（正反馈）
-    - 预测错误：降低预测边权重（负反馈）+ 添加/强化真实边（正反馈）
+    反馈学习机制（Top-K）：
+    - 命中（ground_truth在topk中）：
+      - 对ground_truth边给予基于rank的奖励（rank越小，奖励越高）
+      - 对topk中其他候选边给予较小的奖励（表示它们也是合理的候选）
+    - 未命中（ground_truth不在topk中）：
+      - 对所有topk候选边给予惩罚（它们都没有预测到正确答案）
+      - 强化ground_truth边（正反馈）
     """
     round_num = state['current_round']
     messages = state['messages'].copy()
@@ -174,24 +188,27 @@ def incremental_graph_agent(state: State) -> State:
     # 复制所有用户的增量图
     incremental_graphs = {uid: g.copy() for uid, g in state['incremental_graphs'].items()}
     predictions = state['predictions']
+    top_k = state['top_k']
 
     total_new_edges = 0
     total_updated_edges = 0
-    correct_count = 0
-    wrong_count = 0
+    hit_count = 0    # 命中次数
+    miss_count = 0   # 未命中次数
 
     # 反馈学习参数
-    REWARD_FACTOR = 1.5      # 正确预测的奖励系数
-    PENALTY_FACTOR = 0.5     # 错误预测的惩罚系数
-    GROUND_TRUTH_BONUS = 1.0 # 真实转移的基础权重
+    HIT_BASE_REWARD = 2.0     # 命中时ground_truth的基础奖励
+    RANK_DECAY = 0.8          # rank衰减因子（rank越大，奖励越小）
+    OTHER_CANDIDATE_REWARD = 0.3  # topk中其他候选的奖励
+    MISS_PENALTY = 0.3        # 未命中时topk候选的惩罚
+    GROUND_TRUTH_BONUS = 1.5  # 未命中时ground_truth的强化权重
 
     for pred in predictions:
         user_id = pred['user_id']
         current_poi = pred['current_poi']
-        predicted_poi = pred['predicted_poi']
+        candidates = pred['predicted_candidates']  # [(poi_id, score), ...]
         ground_truth = pred['ground_truth']
-        probability = pred['probability']
-        is_correct = pred['is_correct']
+        is_hit = pred['is_correct']
+        hit_rank = pred['hit_rank']  # 1-based, -1表示未命中
 
         # 获取或创建该用户的增量图
         if user_id not in incremental_graphs:
@@ -200,78 +217,116 @@ def incremental_graph_agent(state: State) -> State:
 
         # 节点ID
         current_node = f"poi_{current_poi}"
-        predicted_node = f"poi_{predicted_poi}"
         ground_truth_node = f"poi_{ground_truth}"
 
-        # 确保POI节点存在
-        for node, poi_id in [(current_node, current_poi),
-                              (predicted_node, predicted_poi),
-                              (ground_truth_node, ground_truth)]:
-            if node not in user_graph:
-                user_graph.add_node(node, node_type='poi', poi_id=poi_id)
+        # 确保当前POI和ground_truth节点存在
+        if current_node not in user_graph:
+            user_graph.add_node(current_node, node_type='poi', poi_id=current_poi)
+        if ground_truth_node not in user_graph:
+            user_graph.add_node(ground_truth_node, node_type='poi', poi_id=ground_truth)
 
-        if is_correct:
-            # 预测正确：强化预测边
-            correct_count += 1
-            reward_weight = probability * REWARD_FACTOR
+        if is_hit:
+            # 命中：ground_truth在topk中
+            hit_count += 1
 
-            if user_graph.has_edge(current_node, predicted_node):
-                user_graph[current_node][predicted_node]['weight'] += reward_weight
-                user_graph[current_node][predicted_node]['count'] += 1
-                user_graph[current_node][predicted_node]['correct_count'] = \
-                    user_graph[current_node][predicted_node].get('correct_count', 0) + 1
-                total_updated_edges += 1
-            else:
-                user_graph.add_edge(
-                    current_node, predicted_node,
-                    edge_type='PREDICTED_TRANSITION',
-                    weight=reward_weight,
-                    count=1,
-                    correct_count=1,
-                    wrong_count=0,
-                    created_round=round_num
-                )
-                total_new_edges += 1
+            # 处理topk中的每个候选
+            for rank, (cand_poi, cand_score) in enumerate(candidates, start=1):
+                cand_node = f"poi_{cand_poi}"
+
+                # 确保候选POI节点存在
+                if cand_node not in user_graph:
+                    user_graph.add_node(cand_node, node_type='poi', poi_id=cand_poi)
+
+                if cand_poi == ground_truth:
+                    # 这是ground_truth，给予基于rank的奖励
+                    # rank=1奖励最高，rank越大奖励越低
+                    reward = HIT_BASE_REWARD * cand_score * (RANK_DECAY ** (rank - 1))
+
+                    if user_graph.has_edge(current_node, cand_node):
+                        user_graph[current_node][cand_node]['weight'] += reward
+                        user_graph[current_node][cand_node]['count'] += 1
+                        user_graph[current_node][cand_node]['hit_count'] = \
+                            user_graph[current_node][cand_node].get('hit_count', 0) + 1
+                        total_updated_edges += 1
+                    else:
+                        user_graph.add_edge(
+                            current_node, cand_node,
+                            edge_type='PREDICTED_TRANSITION',
+                            weight=reward,
+                            count=1,
+                            hit_count=1,
+                            miss_count=0,
+                            created_round=round_num
+                        )
+                        total_new_edges += 1
+                else:
+                    # 这是topk中的其他候选，给予较小的奖励
+                    reward = OTHER_CANDIDATE_REWARD * cand_score
+
+                    if user_graph.has_edge(current_node, cand_node):
+                        user_graph[current_node][cand_node]['weight'] += reward
+                        user_graph[current_node][cand_node]['count'] += 1
+                        total_updated_edges += 1
+                    else:
+                        user_graph.add_edge(
+                            current_node, cand_node,
+                            edge_type='PREDICTED_TRANSITION',
+                            weight=reward,
+                            count=1,
+                            hit_count=0,
+                            miss_count=0,
+                            created_round=round_num
+                        )
+                        total_new_edges += 1
+
         else:
-            # 预测错误
-            wrong_count += 1
+            # 未命中：ground_truth不在topk中
+            miss_count += 1
 
-            # 1. 降低错误预测边的权重（负反馈）
-            penalty_weight = probability * PENALTY_FACTOR
-            if user_graph.has_edge(current_node, predicted_node):
-                # 降低权重但不低于0
-                current_weight = user_graph[current_node][predicted_node]['weight']
-                user_graph[current_node][predicted_node]['weight'] = max(0, current_weight - penalty_weight)
-                user_graph[current_node][predicted_node]['wrong_count'] = \
-                    user_graph[current_node][predicted_node].get('wrong_count', 0) + 1
-                total_updated_edges += 1
-            else:
-                # 即使是新边，也记录错误次数
-                user_graph.add_edge(
-                    current_node, predicted_node,
-                    edge_type='PREDICTED_TRANSITION',
-                    weight=0,  # 错误预测初始权重为0
-                    count=1,
-                    correct_count=0,
-                    wrong_count=1,
-                    created_round=round_num
-                )
-                total_new_edges += 1
+            # 1. 对所有topk候选给予惩罚（负反馈）
+            for cand_poi, cand_score in candidates:
+                cand_node = f"poi_{cand_poi}"
 
-            # 2. 添加/强化真实转移边（正反馈）
+                # 确保候选POI节点存在
+                if cand_node not in user_graph:
+                    user_graph.add_node(cand_node, node_type='poi', poi_id=cand_poi)
+
+                penalty = MISS_PENALTY * cand_score
+
+                if user_graph.has_edge(current_node, cand_node):
+                    # 降低权重但不低于0
+                    current_weight = user_graph[current_node][cand_node]['weight']
+                    user_graph[current_node][cand_node]['weight'] = max(0, current_weight - penalty)
+                    user_graph[current_node][cand_node]['miss_count'] = \
+                        user_graph[current_node][cand_node].get('miss_count', 0) + 1
+                    total_updated_edges += 1
+                else:
+                    # 即使是新边，也记录未命中
+                    user_graph.add_edge(
+                        current_node, cand_node,
+                        edge_type='PREDICTED_TRANSITION',
+                        weight=0,  # 错误预测初始权重为0
+                        count=1,
+                        hit_count=0,
+                        miss_count=1,
+                        created_round=round_num
+                    )
+                    total_new_edges += 1
+
+            # 2. 强化ground_truth边（正反馈）
             if user_graph.has_edge(current_node, ground_truth_node):
                 user_graph[current_node][ground_truth_node]['weight'] += GROUND_TRUTH_BONUS
                 user_graph[current_node][ground_truth_node]['count'] += 1
-                user_graph[current_node][ground_truth_node]['correct_count'] = \
-                    user_graph[current_node][ground_truth_node].get('correct_count', 0) + 1
+                user_graph[current_node][ground_truth_node]['hit_count'] = \
+                    user_graph[current_node][ground_truth_node].get('hit_count', 0) + 1
             else:
                 user_graph.add_edge(
                     current_node, ground_truth_node,
                     edge_type='GROUND_TRUTH_TRANSITION',
                     weight=GROUND_TRUTH_BONUS,
                     count=1,
-                    correct_count=1,
-                    wrong_count=0,
+                    hit_count=1,
+                    miss_count=0,
                     created_round=round_num
                 )
                 total_new_edges += 1
@@ -280,7 +335,7 @@ def incremental_graph_agent(state: State) -> State:
     total_nodes = sum(g.number_of_nodes() for g in incremental_graphs.values())
     total_edges = sum(g.number_of_edges() for g in incremental_graphs.values())
 
-    messages.append(f"  正确预测: {correct_count}, 错误预测: {wrong_count}")
+    messages.append(f"  命中: {hit_count}, 未命中: {miss_count}")
     messages.append(f"  新增边: {total_new_edges}, 更新边: {total_updated_edges}")
     messages.append(f"  用户数: {len(incremental_graphs)}, 总节点: {total_nodes}, 总边: {total_edges}")
 
@@ -302,8 +357,9 @@ def incremental_graph_agent(state: State) -> State:
                 if len(user_predictions) < 3:
                     continue  # 预测太少，跳过
 
-                # 提取POI ID列表
-                predicted_pois = [p['predicted_poi'] for p in user_predictions]
+                # 提取POI ID列表（使用topk候选中的top1作为predicted_poi）
+                predicted_pois = [p['predicted_candidates'][0][0] if len(p['predicted_candidates']) > 0 else -1
+                                  for p in user_predictions]
                 ground_truth_pois = [p['ground_truth'] for p in user_predictions]
 
                 try:
@@ -358,7 +414,7 @@ def incremental_graph_agent(state: State) -> State:
     next_round = round_num + 1
 
     # 判断是否完成：达到最大轮次 或 准确率不再提升
-    is_complete = (next_round > state['max_rounds']) or (no_improve_count >= 1)
+    is_complete = (next_round > state['max_rounds']) or (no_improve_count >= 3)
 
     if is_complete:
         if no_improve_count >= 1:
@@ -400,15 +456,15 @@ def build_workflow() -> StateGraph:
 
     # 添加节点
     workflow.add_node("prediction_agent", prediction_agent)
-    workflow.add_node("incremental_graph_agent", incremental_graph_agent)
+    workflow.add_node("evaluate_agent", evaluate_agent)
 
     # 添加边
     workflow.add_edge(START, "prediction_agent")
-    workflow.add_edge("prediction_agent", "incremental_graph_agent")
+    workflow.add_edge("prediction_agent", "evaluate_agent")
 
     # 条件边：决定是否继续循环
     workflow.add_conditional_edges(
-        "incremental_graph_agent",
+        "evaluate_agent",
         should_continue,
         {
             "continue": "prediction_agent",  # 继续下一轮
@@ -435,8 +491,8 @@ def save_incremental_graphs(graphs: Dict[int, nx.DiGraph], output_path: str):
         pickle.dump(graphs, f, protocol=pickle.HIGHEST_PROTOCOL)
 
 
-def run_workflow(graph_path: str, traj_path: str, target_users: List[int], max_rounds: int = 3):
-    """运行工作流"""
+def run_workflow(graph_path: str, traj_path: str, target_users: List[int], max_rounds: int = 3, top_k: int = 10):
+    """运行工作流 (Top-K版本)"""
     print("加载原始图...")
     original_graph = load_graph(graph_path)
     print(f"原始图: {original_graph.number_of_nodes()} 节点, {original_graph.number_of_edges()} 边")
@@ -460,14 +516,16 @@ def run_workflow(graph_path: str, traj_path: str, target_users: List[int], max_r
         target_users=target_users,
         predictions=[],
         is_complete=False,
-        messages=["=== 开始双Agent轨迹预测 ==="],
+        messages=[f"=== 开始双Agent轨迹预测 (Top-{top_k}) ==="],
         # 早停相关
         current_accuracy=0.0,
         best_accuracy=0.0,
         no_improve_count=0,
         # 用户偏好分析
         use_category_preference=True,  # 启用category偏好分析
-        preference_update_interval=1   # 每2轮更新一次用户偏好
+        preference_update_interval=1,   # 每2轮更新一次用户偏好
+        # Top-K配置
+        top_k=top_k
     )
 
     # 构建并运行工作流
@@ -500,14 +558,16 @@ if __name__ == "__main__":
     output_path = base_dir / "database" / "incremental_graphs.gpickle"
 
     # 选择目标用户（示例：前10个用户）
-    target_users = list(range(998))
+    # target_users = list(range(10))
+    target_users = list(range(10, 20))
 
-    # 运行工作流
+    # 运行工作流（Top-K预测）
     incremental_graphs = run_workflow(
         graph_path=str(graph_path),
         traj_path=str(traj_path),
         target_users=target_users,
-        max_rounds=20
+        max_rounds=20,
+        top_k=5  # Top-10预测
     )
 
     # 保存所有用户的增量图

@@ -1,0 +1,17 @@
+{
+  "total_samples": 987,
+  "reachable_samples": 986,
+  "direct_edge_exists": 277,
+  "hop_distribution": {
+    "1.0": 277,
+    "3.0": 274,
+    "2.0": 187,
+    "0.0": 156,
+    "4.0": 86,
+    "5.0": 6
+  },
+  "avg_edge_weight": 1.4259927797833936,
+  "median_edge_weight": 1.0,
+  "avg_global_percentile": 2.1261383461785868,
+  "avg_source_rank": 12.794223826714802
+}
